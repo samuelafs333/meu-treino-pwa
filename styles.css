@@ -1299,3 +1299,27 @@ html, body {
   margin-right: 4px;
 }
 
+.load-hint {
+  margin-top: 9px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--primary-soft);
+  color: var(--primary-ink);
+  font-size: 12.5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.load-hint strong {
+  font-weight: 700;
+}
+
+.load-hint-note {
+  font-size: 11px;
+  opacity: 0.82;
+}
+
+

@@ -419,6 +419,12 @@
               ${tagsHtml}
             </div>
             <div class="cue-box"><strong>Coluna:</strong> ${ex.cue}</div>
+            ${ex.suggestedLoad ? `
+              <div class="load-hint">
+                <span><strong>Carga inicial sugerida:</strong> ${ex.suggestedLoad}</span>
+                <span class="load-hint-note">Sobrar 3–4 reps</span>
+              </div>
+            ` : ''}
             <div class="sets-table">
               ${headHtml}
               ${rowsHtml}
