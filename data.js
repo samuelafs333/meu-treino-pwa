@@ -10,8 +10,8 @@ window.APP_DATA = {
       id: 'A',
       dayShort: 'Seg',
       dayFull: 'Segunda-feira',
-      title: 'Costas (Postura), Peitoral Leve & Bíceps',
-      subtitle: 'Foco em dorsais/escápulas + ativação leve de peitoral',
+      title: 'Costas (Postura) & Bíceps',
+      subtitle: 'Foco principal em dorsais, escápulas e cervical protegida',
       duration: '50–55 min',
       exercises: [
         {
@@ -78,19 +78,6 @@ window.APP_DATA = {
           rest: 60,
           tags: ['Bíceps', 'Unilateral'],
           cue: 'Costas e cabeça apoiadas no encosto do banco. Evite balançar o tronco ou compensar o lado da escoliose.'
-        },
-        {
-          id: 'a6',
-          name: 'Supino Inclinado na Máquina (Carga Leve)',
-          machine: 'Máquina Supino Inclinado (ou Flexão Inclinada no Banco)',
-          img: './img/a6.jpg',
-          suggestedLoad: '5–15 kg total (1–2 placas)',
-          sets: 2,
-          reps: '12–15',
-          defaultReps: '12',
-          rest: 60,
-          tags: ['Peitoral leve', 'Encosto total'],
-          cue: 'Estímulo leve de adaptação sem sobrecarregar a postura! Costas e cabeça totalmente apoiadas no encosto e ombros baixos longe das orelhas.'
         }
       ],
       cardio: {
@@ -212,7 +199,87 @@ window.APP_DATA = {
       id: 'C',
       dayShort: 'Qua',
       dayFull: 'Quarta-feira',
-      title: 'Cardio Zona 2 & Coluna',
+      title: 'Peitoral Leve, Ombros Seguros & Tríceps',
+      subtitle: '1º estímulo leve de peitoral + equilíbrio postural',
+      duration: '50–55 min',
+      exercises: [
+        {
+          id: 'd1',
+          name: 'Supino Reto com Halteres ou Máquina (Leve)',
+          machine: 'Banco Reto + Par de Halteres (ou Supino Máquina)',
+          img: './img/d1.jpg',
+          suggestedLoad: '4–8 kg/mão ou 10–20 kg (máq.)',
+          sets: 3,
+          reps: '10–12',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Peitoral leve', 'Simetria'],
+          cue: 'Carga leve a moderada nesta fase! Halteres ajudam na simetria da escoliose. Cabeça sempre apoiada no banco e ombros encaixados.'
+        },
+        {
+          id: 'd2',
+          name: 'Crucifixo Máquina (Peck Deck — Leve)',
+          machine: 'Máquina Peck Deck (Voador)',
+          img: './img/d2.jpg',
+          suggestedLoad: '10–20 kg (2–3 placas — leve)',
+          sets: 2,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Peitoral leve'],
+          cue: '2 séries leves e bem controladas! Amplitude confortável sem projetar os ombros para frente; costas e nuca relaxadas no apoio.'
+        },
+        {
+          id: 'd3',
+          name: 'Elevação Lateral com Halteres (Sentado)',
+          machine: 'Banco 90° c/ Encosto + Halteres Leves',
+          img: './img/d3.jpg',
+          suggestedLoad: '2–4 kg por mão (sempre leve)',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Ombros', 'Carga leve'],
+          cue: 'Carga leve! Suba apenas até a linha dos ombros (braços levemente à frente ~30°), sem encolher o trapézio/pescoço.'
+        },
+        {
+          id: 'd4',
+          name: 'Face Pull na Polia (Ativação Postural)',
+          machine: 'Cross Over / Polia Ajustável c/ Corda',
+          img: './img/a3.jpg',
+          suggestedLoad: '5–12 kg (1–2 placas)',
+          sets: 2,
+          reps: '15',
+          defaultReps: '15',
+          rest: 45,
+          tags: ['Postura', 'Cervical segura'],
+          cue: 'Equilibra o treino de peito e protege ombros e cervical. Movimento controlado e ombros baixos.'
+        },
+        {
+          id: 'd5',
+          name: 'Tríceps na Polia com Corda',
+          machine: 'Cross Over / Polia Alta c/ Corda',
+          img: './img/d5.jpg',
+          suggestedLoad: '10–15 kg (2–3 placas)',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Tríceps'],
+          cue: 'Cotovelos colados ao tronco, coluna neutra. Evite projetar a cabeça para frente ao fazer força.'
+        }
+      ],
+      cardio: {
+        id: 'cd',
+        title: 'Cardio Final — 15 min',
+        detail: 'Caminhada inclinada, bicicleta ergométrica ou elíptico em ritmo moderado.'
+      }
+    },
+    {
+      id: 'D',
+      dayShort: 'Qui',
+      dayFull: 'Quinta-feira',
+      title: 'Cardio Zona 2 & Coluna (Recuperação Ativa)',
       subtitle: 'Queima de gordura sem impacto + estabilidade para escoliose',
       duration: '45–50 min',
       exercises: [
@@ -291,91 +358,11 @@ window.APP_DATA = {
       cardio: null
     },
     {
-      id: 'D',
-      dayShort: 'Qui',
-      dayFull: 'Quinta-feira',
-      title: 'Peitoral Leve, Ombros Seguros & Tríceps',
-      subtitle: 'Peitoral com carga leve/controlada + equilíbrio postural',
-      duration: '50–55 min',
-      exercises: [
-        {
-          id: 'd1',
-          name: 'Supino Reto com Halteres ou Máquina (Leve)',
-          machine: 'Banco Reto + Par de Halteres (ou Supino Máquina)',
-          img: './img/d1.jpg',
-          suggestedLoad: '4–8 kg/mão ou 10–20 kg (máq.)',
-          sets: 3,
-          reps: '10–12',
-          defaultReps: '12',
-          rest: 60,
-          tags: ['Peitoral leve', 'Simetria'],
-          cue: 'Carga leve a moderada nesta fase! Halteres ajudam na simetria da escoliose. Cabeça sempre apoiada no banco e ombros encaixados.'
-        },
-        {
-          id: 'd2',
-          name: 'Crucifixo Máquina (Peck Deck — Leve)',
-          machine: 'Máquina Peck Deck (Voador)',
-          img: './img/d2.jpg',
-          suggestedLoad: '10–20 kg (2–3 placas — leve)',
-          sets: 2,
-          reps: '12–15',
-          defaultReps: '12',
-          rest: 60,
-          tags: ['Peitoral leve'],
-          cue: '2 séries leves e bem controladas! Amplitude confortável sem projetar os ombros para frente; costas e nuca relaxadas no apoio.'
-        },
-        {
-          id: 'd3',
-          name: 'Elevação Lateral com Halteres (Sentado)',
-          machine: 'Banco 90° c/ Encosto + Halteres Leves',
-          img: './img/d3.jpg',
-          suggestedLoad: '2–4 kg por mão (sempre leve)',
-          sets: 3,
-          reps: '12–15',
-          defaultReps: '12',
-          rest: 60,
-          tags: ['Ombros', 'Carga leve'],
-          cue: 'Carga leve! Suba apenas até a linha dos ombros (braços levemente à frente ~30°), sem encolher o trapézio/pescoço.'
-        },
-        {
-          id: 'd4',
-          name: 'Face Pull na Polia (Ativação Postural)',
-          machine: 'Cross Over / Polia Ajustável c/ Corda',
-          img: './img/a3.jpg',
-          suggestedLoad: '5–12 kg (1–2 placas)',
-          sets: 2,
-          reps: '15',
-          defaultReps: '15',
-          rest: 45,
-          tags: ['Postura', 'Cervical segura'],
-          cue: 'Equilibra o treino de peito e protege ombros e cervical. Movimento controlado e ombros baixos.'
-        },
-        {
-          id: 'd5',
-          name: 'Tríceps na Polia com Corda',
-          machine: 'Cross Over / Polia Alta c/ Corda',
-          img: './img/d5.jpg',
-          suggestedLoad: '10–15 kg (2–3 placas)',
-          sets: 3,
-          reps: '12–15',
-          defaultReps: '12',
-          rest: 60,
-          tags: ['Tríceps'],
-          cue: 'Cotovelos colados ao tronco, coluna neutra. Evite projetar a cabeça para frente ao fazer força.'
-        }
-      ],
-      cardio: {
-        id: 'cd',
-        title: 'Cardio Final — 15 min',
-        detail: 'Caminhada inclinada, bicicleta ergométrica ou elíptico em ritmo moderado.'
-      }
-    },
-    {
       id: 'E',
       dayShort: 'Sex',
       dayFull: 'Sexta-feira',
       title: 'Costas Unilateral, Posterior & Glúteos',
-      subtitle: '2º estímulo de costas focado em escoliose + base forte',
+      subtitle: '2º foco de costas (escoliose) + 2º foco forte de glúteos',
       duration: '50–55 min',
       exercises: [
         {
@@ -460,7 +447,102 @@ window.APP_DATA = {
       cardio: {
         id: 'ce',
         title: 'Cardio Final — 15 min',
-        detail: 'Caminhada inclinada ou bicicleta ergométrica para fechar a semana com chave de ouro.'
+        detail: 'Caminhada inclinada ou bicicleta ergométrica em ritmo moderado.'
+      }
+    },
+    {
+      id: 'F',
+      dayShort: 'Sáb',
+      dayFull: 'Sábado',
+      title: 'Peitoral Leve, Postura, Braços & Cardio',
+      subtitle: 'Fechamento leve da semana + bônus metabólico p/ queima de gordura',
+      duration: '45–50 min',
+      exercises: [
+        {
+          id: 'a6',
+          name: 'Supino Inclinado na Máquina (Carga Leve)',
+          machine: 'Máquina Supino Inclinado (ou Flexão Inclinada no Banco)',
+          img: './img/a6.jpg',
+          suggestedLoad: '5–15 kg total (1–2 placas)',
+          sets: 2,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Peitoral leve', 'Encosto total'],
+          cue: '2º estímulo leve de peitoral na semana (72h após quarta). Costas e cabeça totalmente apoiadas no encosto e ombros baixos longe das orelhas.'
+        },
+        {
+          id: 'f2',
+          name: 'Face Pull na Polia com Corda (Postura)',
+          machine: 'Cross Over / Polia Ajustável c/ Corda',
+          img: './img/a3.jpg',
+          suggestedLoad: '5–12 kg (1–2 placas — leve)',
+          sets: 3,
+          reps: '15',
+          defaultReps: '15',
+          rest: 45,
+          tags: ['Postura', 'Escápulas'],
+          cue: 'Mantém os ombros abertos e protege a cervical. Puxe em direção à testa abrindo os cotovelos sem tensionar o pescoço.'
+        },
+        {
+          id: 'f3',
+          name: 'Elevação Lateral Sentado (Carga Leve)',
+          machine: 'Banco 90° c/ Encosto + Halteres Leves',
+          img: './img/d3.jpg',
+          suggestedLoad: '2–4 kg por mão (sempre leve)',
+          sets: 2,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Ombros', 'Carga leve'],
+          cue: 'Suba apenas até a linha dos ombros (braços levemente à frente), mantendo o trapézio e o pescoço completamente soltos.'
+        },
+        {
+          id: 'f4',
+          name: 'Rosca Alternada c/ Halteres (Sentado)',
+          machine: 'Banco Regulável Inclinado + Halteres',
+          img: './img/a5.jpg',
+          suggestedLoad: '3–6 kg por mão',
+          sets: 2,
+          reps: '12 / braço',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Bíceps', 'Unilateral'],
+          cue: 'Costas e cabeça apoiadas no encosto; controle na descida sem balançar o tronco.'
+        },
+        {
+          id: 'f5',
+          name: 'Tríceps na Polia com Corda',
+          machine: 'Cross Over / Polia Alta c/ Corda',
+          img: './img/d5.jpg',
+          suggestedLoad: '10–15 kg (2–3 placas)',
+          sets: 2,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Tríceps'],
+          cue: 'Cotovelos fixos ao lado do corpo, coluna neutra e olhar reto à frente.'
+        },
+        {
+          id: 'f6',
+          name: 'Alongamento Peitoral + Rotação Torácica',
+          machine: 'Colchonete + Toalha dobrada sob a cabeça',
+          img: './img/c4.jpg',
+          suggestedLoad: 'Sem carga (soltura semanal)',
+          sets: 2,
+          reps: '30s / lado',
+          defaultReps: '30s',
+          timedSeconds: 30,
+          noWeight: true,
+          rest: 30,
+          tags: ['Mobilidade', 'Alívio cervical'],
+          cue: 'Fecha a semana abrindo o peito e aliviando qualquer tensão acumulada nos ombros e cervical.'
+        }
+      ],
+      cardio: {
+        id: 'cf',
+        title: 'Cardio Final Queima de Gordura — 20 a 25 min',
+        detail: 'Caminhada inclinada na esteira (4–8%), bicicleta ergométrica ou elíptico em ritmo moderado (Zona 2) para acelerar a meta dos -2 kg!'
       }
     }
   ],
@@ -554,13 +636,13 @@ window.APP_DATA = {
       id: 'p1',
       label: 'Semanas 1–2',
       name: 'Adaptação e Técnica',
-      desc: 'Cargas leves a moderadas (sobrando 3–4 repetições). Se houver muito cansaço muscular, faça 2 séries em vez de 3. Meta: sair bem e criar o ritmo.'
+      desc: 'Cargas leves a moderadas (sobrando 3–4 repetições). Em 6x/semana, priorize sair bem disposto e sem dor muscular excessiva (pode fazer 2 séries se sentir fadiga).'
     },
     {
       id: 'p2',
       label: 'Semanas 3–4',
       name: 'Ritmo e Consistência',
-      desc: 'Complete as 3 séries de todos os exercícios com técnica limpa. Foco em cumprir 4 a 5 treinos na semana e manter a regra 80/20 na alimentação.'
+      desc: 'Complete todas as séries com técnica limpa. Foco em manter 5 a 6 dias na semana e a regra 80/20 na alimentação.'
     },
     {
       id: 'p3',

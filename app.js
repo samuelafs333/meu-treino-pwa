@@ -11,8 +11,8 @@
   };
 
   const defaultDayWorkout = () => {
-    const dow = new Date().getDay(); // 0 Sun, 1 Mon ... 5 Fri, 6 Sat
-    const map = { 1: 'A', 2: 'B', 3: 'C', 4: 'D', 5: 'E' };
+    const dow = new Date().getDay(); // 0 Sun, 1 Mon ... 6 Sat
+    const map = { 1: 'A', 2: 'B', 3: 'C', 4: 'D', 5: 'E', 6: 'F' };
     return map[dow] || 'A';
   };
 
@@ -244,13 +244,13 @@
     document.getElementById('header-subtitle').textContent = `Ritmo & Coluna · ${phaseObj.label}`;
   };
 
-  // Render: Weekend banner
+  // Render: Sunday rest banner
   const renderWeekendBanner = () => {
     const dow = new Date().getDay();
     const banner = document.getElementById('weekend-banner');
-    if (dow === 0 || dow === 6) {
+    if (dow === 0) {
       banner.style.display = 'flex';
-      banner.innerHTML = '<span><strong>Fim de semana:</strong> recuperação muscular. Opcional: caminhada leve de 20–40 min.</span>';
+      banner.innerHTML = '<span><strong>Domingo:</strong> dia de descanso e recuperação muscular. Opcional: caminhada leve de 20–40 min.</span>';
     } else {
       banner.style.display = 'none';
     }
@@ -261,7 +261,7 @@
     renderWeekendBanner();
 
     const completedCount = DATA.workouts.filter((w) => state.completedWorkouts[w.id]).length;
-    document.getElementById('weekly-streak').textContent = `${completedCount}/5 treinos`;
+    document.getElementById('weekly-streak').textContent = `${completedCount}/${DATA.workouts.length} treinos`;
 
     // Day strip
     const strip = document.getElementById('day-strip');
@@ -528,7 +528,7 @@
       renderTreino();
       if (state.completedWorkouts[workout.id]) {
         const count = DATA.workouts.filter((w) => state.completedWorkouts[w.id]).length;
-        showToast(`Treino ${workout.id} concluído! (${count}/5 na semana)`);
+        showToast(`Treino ${workout.id} concluído! (${count}/${DATA.workouts.length} na semana)`);
       }
     });
   };

@@ -194,8 +194,8 @@ html, body {
 
 .day-strip {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 6px;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 5px;
   margin-bottom: 14px;
 }
 
