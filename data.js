@@ -10,8 +10,8 @@ window.APP_DATA = {
       id: 'A',
       dayShort: 'Seg',
       dayFull: 'Segunda-feira',
-      title: 'Costas (Postura) & Bíceps',
-      subtitle: 'Foco em dorsais, escápulas e estabilidade cervical',
+      title: 'Costas (Postura), Peitoral Leve & Bíceps',
+      subtitle: 'Foco em dorsais/escápulas + ativação leve de peitoral',
       duration: '50–55 min',
       exercises: [
         {
@@ -73,6 +73,18 @@ window.APP_DATA = {
           rest: 60,
           tags: ['Bíceps', 'Unilateral'],
           cue: 'Costas e cabeça apoiadas no encosto do banco. Evite balançar o tronco ou compensar o lado da escoliose.'
+        },
+        {
+          id: 'a6',
+          name: 'Supino Inclinado na Máquina (Carga Leve)',
+          machine: 'Máquina Supino Inclinado (ou Flexão Inclinada no Banco)',
+          img: './img/a6.svg',
+          sets: 2,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Peitoral leve', 'Encosto total'],
+          cue: 'Estímulo leve de adaptação sem sobrecarregar a postura! Costas e cabeça totalmente apoiadas no encosto e ombros baixos longe das orelhas.'
         }
       ],
       cardio: {
@@ -85,8 +97,8 @@ window.APP_DATA = {
       id: 'B',
       dayShort: 'Ter',
       dayFull: 'Terça-feira',
-      title: 'Pernas (Quadríceps) & Core',
-      subtitle: 'Zero carga axial sobre a cervical',
+      title: 'Pernas, Glúteo & Core',
+      subtitle: 'Zero carga axial sobre a cervical + 1º foco direto de glúteo',
       duration: '50–55 min',
       exercises: [
         {
@@ -124,6 +136,18 @@ window.APP_DATA = {
           rest: 60,
           tags: ['Quadríceps'],
           cue: 'Costas e cabeça bem apoiadas. Controle a descida sem soltar o peso de uma vez.'
+        },
+        {
+          id: 'b7',
+          name: 'Glúteo na Polia Baixa (Coice c/ Tornozeleira)',
+          machine: 'Cross Over / Polia Baixa + Tornozeleira',
+          img: './img/b7.svg',
+          sets: 3,
+          reps: '12–15 / lado',
+          defaultReps: '12',
+          rest: 45,
+          tags: ['Glúteo', 'Unilateral'],
+          cue: 'Apoie as mãos na torre, tronco estável e olhar alinhado. Estenda a perna para trás contraindo o glúteo sem arquear a lombar. Comece pelo lado mais fraco.'
         },
         {
           id: 'b4',
@@ -252,33 +276,33 @@ window.APP_DATA = {
       id: 'D',
       dayShort: 'Qui',
       dayFull: 'Quinta-feira',
-      title: 'Peito, Ombros Seguros & Tríceps',
-      subtitle: 'Empurrar com controle + equilíbrio postural',
+      title: 'Peitoral Leve, Ombros Seguros & Tríceps',
+      subtitle: 'Peitoral com carga leve/controlada + equilíbrio postural',
       duration: '50–55 min',
       exercises: [
         {
           id: 'd1',
-          name: 'Supino Reto com Halteres ou Máquina',
+          name: 'Supino Reto com Halteres ou Máquina (Leve)',
           machine: 'Banco Reto + Par de Halteres (ou Supino Máquina)',
           img: './img/d1.svg',
           sets: 3,
           reps: '10–12',
           defaultReps: '12',
           rest: 60,
-          tags: ['Peito', 'Simetria'],
-          cue: 'Halteres ajudam na simetria da escoliose. Cabeça sempre apoiada no banco (não levante o pescoço) e ombros encaixados.'
+          tags: ['Peitoral leve', 'Simetria'],
+          cue: 'Carga leve a moderada nesta fase! Halteres ajudam na simetria da escoliose. Cabeça sempre apoiada no banco e ombros encaixados.'
         },
         {
           id: 'd2',
-          name: 'Crucifixo Máquina (Peck Deck) ou Inclinado',
+          name: 'Crucifixo Máquina (Peck Deck — Leve)',
           machine: 'Máquina Peck Deck (Voador)',
           img: './img/d2.svg',
-          sets: 3,
+          sets: 2,
           reps: '12–15',
           defaultReps: '12',
           rest: 60,
-          tags: ['Peito'],
-          cue: 'Amplitude confortável sem projetar os ombros para frente. Costas e nuca relaxadas no apoio.'
+          tags: ['Peitoral leve'],
+          cue: '2 séries leves e bem controladas! Amplitude confortável sem projetar os ombros para frente; costas e nuca relaxadas no apoio.'
         },
         {
           id: 'd3',
@@ -390,6 +414,18 @@ window.APP_DATA = {
           rest: 45,
           tags: ['Glúteo médio', 'Estabilidade'],
           cue: 'Fortalece o glúteo médio, estabilizando o quadril e a base da coluna vertebral.'
+        },
+        {
+          id: 'e6',
+          name: 'Afundo Estático c/ Halteres Leves (ou Livre)',
+          machine: 'Halteres Leves nas Mãos (Área Livre)',
+          img: './img/e6.svg',
+          sets: 3,
+          reps: '10–12 / lado',
+          defaultReps: '10',
+          rest: 60,
+          tags: ['Glúteo & Pernas', 'Unilateral'],
+          cue: 'Halteres nas mãos ao lado do corpo (nunca barra no pescoço). Tronco ereto, desça controlado e suba empurrando pelo calcanhar da frente. Comece pela perna mais fraca.'
         }
       ],
       cardio: {

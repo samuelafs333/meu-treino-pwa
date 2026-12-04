@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#D95F2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <radialGradient id="muscleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F6B52" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0F6B52" stop-opacity="0.1"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#F5F6F3"/>
+
+  <ellipse cx="400" cy="516" rx="250" ry="12" fill="#E3E6DF"/>
+  <!-- Back leg bent knee hovering near floor -->
+  <path d="M 404 334 L 466 446 L 548 486" fill="none" stroke="#242B28" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="536" y="476" width="34" height="28" rx="8" fill="#1C221F"/>
+  <!-- Front leg 90 degrees -->
+  <path d="M 398 334 L 292 348 L 292 496" fill="none" stroke="#2D3532" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="260" y="490" width="48" height="16" rx="7" fill="#1C221F"/>
+  <!-- Glute & quad emerald highlight on front leg -->
+  <ellipse cx="386" cy="342" rx="36" ry="24" fill="url(#muscleGlow)"/>
+  <ellipse cx="332" cy="344" rx="38" ry="16" fill="url(#muscleGlow)"/>
+  <!-- Upright neutral torso -->
+  <path d="M 396 184 L 402 332" stroke="#3E4944" stroke-width="52" stroke-linecap="round"/>
+  <!-- Neutral head looking straight ahead -->
+  <circle cx="394" cy="134" r="30" fill="#D9B296" stroke="#1E2421" stroke-width="3"/>
+  <path d="M 376 110 C 402 100, 426 116, 422 142" fill="#3B332E"/>
+  <!-- Arms hanging straight at sides holding light dumbbells (ZERO neck load) -->
+  <path d="M 396 208 L 396 344" stroke="#D9B296" stroke-width="22" stroke-linecap="round"/>
+  <!-- Dumbbell at side -->
+  <rect x="366" y="342" width="60" height="14" rx="5" fill="#1C221F"/>
+  <rect x="362" y="328" width="16" height="42" rx="5" fill="#181D1B"/>
+  <rect x="414" y="328" width="16" height="42" rx="5" fill="#181D1B"/>
+  <!-- Vertical up-down motion arrow -->
+  <line x1="226" y1="312" x2="226" y2="394" stroke="#D95F2B" stroke-width="3.5" stroke-linecap="round" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+</svg>

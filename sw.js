@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meu-treino-v2';
+const CACHE_NAME = 'meu-treino-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -15,12 +15,14 @@ const ASSETS = [
   './img/a3.jpg',
   './img/a4.jpg',
   './img/a5.jpg',
+  './img/a6.svg',
   './img/b1.jpg',
   './img/b2.jpg',
   './img/b3.jpg',
   './img/b4.jpg',
   './img/b5.jpg',
   './img/b6.jpg',
+  './img/b7.svg',
   './img/c0.jpg',
   './img/c1.jpg',
   './img/c2.jpg',
@@ -34,7 +36,8 @@ const ASSETS = [
   './img/e2.svg',
   './img/e3.svg',
   './img/e4.svg',
-  './img/e5.svg'
+  './img/e5.svg',
+  './img/e6.svg'
 ];
 
 self.addEventListener('install', (event) => {
