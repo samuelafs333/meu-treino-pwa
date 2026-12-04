@@ -182,6 +182,27 @@
       </button>
     </nav>
 
+    <!-- MODAL ILUSTRAÇÃO DO APARELHO E POSIÇÃO -->
+    <div id="guide-modal-backdrop" class="guide-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="guide-modal-title">
+      <div class="guide-modal">
+        <div class="guide-modal-head">
+          <div>
+            <h2 id="guide-modal-title" class="guide-modal-title"></h2>
+            <span id="guide-modal-machine" class="guide-modal-machine"></span>
+          </div>
+          <button id="guide-modal-close" class="t-btn" type="button" aria-label="Fechar guia visual">✕</button>
+        </div>
+        <div class="guide-modal-img-wrap">
+          <img id="guide-modal-img" src="" alt="">
+        </div>
+        <div class="guide-modal-legend">
+          <span><span class="legend-dot" style="background:#0F6B52;"></span>Músculo trabalhado</span>
+          <span><span class="legend-dot" style="background:#D95F2B;"></span>Direção do movimento</span>
+        </div>
+        <div id="guide-modal-cue" class="cue-box" style="margin-top:0;"></div>
+      </div>
+    </div>
+
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
   </div>
 

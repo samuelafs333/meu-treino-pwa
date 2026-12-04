@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#D95F2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <radialGradient id="muscleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F6B52" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0F6B52" stop-opacity="0.1"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#F5F6F3"/>
+
+  <ellipse cx="400" cy="516" rx="240" ry="12" fill="#E3E6DF"/>
+  <!-- Machine tower behind -->
+  <rect x="390" y="102" width="145" height="404" rx="12" fill="none" stroke="#1E2421" stroke-width="14"/>
+  <rect x="422" y="340" width="80" height="156" rx="4" fill="#2A312E"/>
+  <!-- Seat and backrest -->
+  <rect x="424" y="182" width="30" height="186" rx="10" fill="#232926"/>
+  <rect x="300" y="352" width="150" height="24" rx="10" fill="#232926"/>
+  <rect x="320" y="376" width="22" height="128" rx="4" fill="#1C221F"/>
+  <!-- Top thigh stabilization pad -->
+  <rect x="292" y="294" width="60" height="26" rx="12" fill="#353D39"/>
+  <!-- Pivot & lower ankle roller -->
+  <circle cx="305" cy="364" r="22" fill="#1E2421"/>
+  <line x1="305" y1="364" x2="255" y2="452" stroke="#1E2421" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="255" cy="452" r="20" fill="#353D39"/>
+  <!-- Person seated with relaxed neutral head on backrest -->
+  <circle cx="402" cy="186" r="29" fill="#D9B296" stroke="#1E2421" stroke-width="3"/>
+  <path d="M 384 162 C 412 152, 434 168, 430 194" fill="#3B332E"/>
+  <path d="M 404 226 L 396 342" stroke="#3E4944" stroke-width="48" stroke-linecap="round"/>
+  <!-- Thighs horizontal & lower legs curling back/down -->
+  <path d="M 396 340 L 298 340 L 252 440" fill="none" stroke="#2D3532" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Hamstring emerald highlight -->
+  <ellipse cx="348" cy="352" rx="42" ry="18" fill="url(#muscleGlow)"/>
+  <!-- Arm holding side handle -->
+  <path d="M 392 252 L 352 330" stroke="#D9B296" stroke-width="20" stroke-linecap="round"/>
+  <!-- Curl down-back arrow -->
+  <path d="M 208 395 Q 214 446 250 478" fill="none" stroke="#D95F2B" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+</svg>

@@ -17,6 +17,8 @@ window.APP_DATA = {
         {
           id: 'a1',
           name: 'Puxada Frontal na Polia (Pegada Neutra/Supinada)',
+          machine: 'Puxador Alto (Polia c/ Triângulo ou Barra)',
+          img: './img/a1.jpg',
           sets: 3,
           reps: '10–12',
           defaultReps: '12',
@@ -27,6 +29,8 @@ window.APP_DATA = {
         {
           id: 'a2',
           name: 'Remada Máquina com Apoio no Peito',
+          machine: 'Remada Sentada Articulada c/ Apoio',
+          img: './img/a2.jpg',
           sets: 3,
           reps: '10–12',
           defaultReps: '12',
@@ -37,6 +41,8 @@ window.APP_DATA = {
         {
           id: 'a3',
           name: 'Face Pull na Polia com Corda',
+          machine: 'Cross Over / Polia Ajustável c/ Corda',
+          img: './img/a3.jpg',
           sets: 3,
           reps: '12–15',
           defaultReps: '15',
@@ -47,6 +53,8 @@ window.APP_DATA = {
         {
           id: 'a4',
           name: 'Pullover na Polia Alta (Corda ou Barra)',
+          machine: 'Cross Over / Polia Alta c/ Barra Reta ou Corda',
+          img: './img/a4.jpg',
           sets: 3,
           reps: '12–15',
           defaultReps: '12',
@@ -57,6 +65,8 @@ window.APP_DATA = {
         {
           id: 'a5',
           name: 'Rosca Alternada com Halteres (Sentado)',
+          machine: 'Banco Regulável Inclinado + Halteres',
+          img: './img/a5.jpg',
           sets: 3,
           reps: '10–12 / braço',
           defaultReps: '12',
@@ -82,6 +92,8 @@ window.APP_DATA = {
         {
           id: 'b1',
           name: 'Leg Press 45° ou Horizontal',
+          machine: 'Aparelho Leg Press 45° (ou Horizontal)',
+          img: './img/b1.jpg',
           sets: 3,
           reps: '12–15',
           defaultReps: '15',
@@ -92,6 +104,8 @@ window.APP_DATA = {
         {
           id: 'b2',
           name: 'Agachamento Goblet (Haltere no Peito)',
+          machine: '1 Haltere Livre (Área de Pesos)',
+          img: './img/b2.jpg',
           sets: 3,
           reps: '10–12',
           defaultReps: '12',
@@ -102,6 +116,8 @@ window.APP_DATA = {
         {
           id: 'b3',
           name: 'Cadeira Extensora',
+          machine: 'Máquina Cadeira Extensora',
+          img: './img/b3.jpg',
           sets: 3,
           reps: '12–15',
           defaultReps: '12',
@@ -112,6 +128,8 @@ window.APP_DATA = {
         {
           id: 'b4',
           name: 'Panturrilha Sentado ou no Leg Press',
+          machine: 'Banco Solear (Panturrilha Sentado)',
+          img: './img/b4.jpg',
           sets: 3,
           reps: '15',
           defaultReps: '15',
@@ -122,6 +140,8 @@ window.APP_DATA = {
         {
           id: 'b5',
           name: 'Dead Bug (Inseto Morto)',
+          machine: 'Colchonete (Solo)',
+          img: './img/b5.jpg',
           sets: 3,
           reps: '8–10 / lado',
           defaultReps: '10',
@@ -133,6 +153,8 @@ window.APP_DATA = {
         {
           id: 'b6',
           name: 'Prancha Frontal (Chão ou Banco)',
+          machine: 'Colchonete (ou Banco Inclinado)',
+          img: './img/b6.jpg',
           sets: 3,
           reps: '20–35s',
           defaultReps: '25s',
@@ -160,6 +182,8 @@ window.APP_DATA = {
         {
           id: 'c0',
           name: 'Cardio Zona 2 (30 a 35 min)',
+          machine: 'Esteira Inclinada (ou Bike / Elíptico)',
+          img: './img/c0.jpg',
           sets: 1,
           reps: '30–35 min',
           defaultReps: '30 min',
@@ -171,6 +195,8 @@ window.APP_DATA = {
         {
           id: 'c1',
           name: 'Bird-Dog (Perdigueiro em 4 Apoios)',
+          machine: 'Colchonete (Solo)',
+          img: './img/c1.jpg',
           sets: 3,
           reps: '8–10 / lado',
           defaultReps: '10',
@@ -182,6 +208,8 @@ window.APP_DATA = {
         {
           id: 'c2',
           name: 'Pallof Press na Polia (Anti-rotação)',
+          machine: 'Cross Over / Polia Média c/ Puxador Unilateral',
+          img: './img/c2.jpg',
           sets: 3,
           reps: '10 / lado',
           defaultReps: '10',
@@ -192,6 +220,8 @@ window.APP_DATA = {
         {
           id: 'c3',
           name: 'Prancha Lateral (Joelhos ou Estendida)',
+          machine: 'Colchonete (Solo)',
+          img: './img/c3.svg',
           sets: 3,
           reps: '15–25s / lado',
           defaultReps: '20s',
@@ -204,6 +234,8 @@ window.APP_DATA = {
         {
           id: 'c4',
           name: 'Alongamento Peitoral + Rotação Torácica',
+          machine: 'Colchonete + Toalha dobrada sob a cabeça',
+          img: './img/c4.svg',
           sets: 2,
           reps: '30s / lado',
           defaultReps: '30s',
@@ -227,6 +259,8 @@ window.APP_DATA = {
         {
           id: 'd1',
           name: 'Supino Reto com Halteres ou Máquina',
+          machine: 'Banco Reto + Par de Halteres (ou Supino Máquina)',
+          img: './img/d1.svg',
           sets: 3,
           reps: '10–12',
           defaultReps: '12',
@@ -237,6 +271,8 @@ window.APP_DATA = {
         {
           id: 'd2',
           name: 'Crucifixo Máquina (Peck Deck) ou Inclinado',
+          machine: 'Máquina Peck Deck (Voador)',
+          img: './img/d2.svg',
           sets: 3,
           reps: '12–15',
           defaultReps: '12',
@@ -247,6 +283,8 @@ window.APP_DATA = {
         {
           id: 'd3',
           name: 'Elevação Lateral com Halteres (Sentado)',
+          machine: 'Banco 90° c/ Encosto + Halteres Leves',
+          img: './img/d3.svg',
           sets: 3,
           reps: '12–15',
           defaultReps: '12',
@@ -257,6 +295,8 @@ window.APP_DATA = {
         {
           id: 'd4',
           name: 'Face Pull na Polia (Ativação Postural)',
+          machine: 'Cross Over / Polia Ajustável c/ Corda',
+          img: './img/a3.jpg',
           sets: 2,
           reps: '15',
           defaultReps: '15',
@@ -267,6 +307,8 @@ window.APP_DATA = {
         {
           id: 'd5',
           name: 'Tríceps na Polia com Corda',
+          machine: 'Cross Over / Polia Alta c/ Corda',
+          img: './img/d5.svg',
           sets: 3,
           reps: '12–15',
           defaultReps: '12',
@@ -292,6 +334,8 @@ window.APP_DATA = {
         {
           id: 'e1',
           name: 'Remada Unilateral com Haltere (Serrote)',
+          machine: 'Banco Reto + 1 Haltere',
+          img: './img/e1.svg',
           sets: 3,
           reps: '10–12 / lado',
           defaultReps: '12',
@@ -302,6 +346,8 @@ window.APP_DATA = {
         {
           id: 'e2',
           name: 'Puxada Unilateral na Polia Alta',
+          machine: 'Cross Over / Polia Alta c/ Puxador Unilateral',
+          img: './img/e2.svg',
           sets: 3,
           reps: '10–12 / lado',
           defaultReps: '12',
@@ -312,6 +358,8 @@ window.APP_DATA = {
         {
           id: 'e3',
           name: 'Elevação Pélvica (Máquina ou Ponte)',
+          machine: 'Máquina de Elevação Pélvica ou Banco + Colchonete',
+          img: './img/e3.svg',
           sets: 3,
           reps: '12–15',
           defaultReps: '15',
@@ -322,6 +370,8 @@ window.APP_DATA = {
         {
           id: 'e4',
           name: 'Cadeira Flexora',
+          machine: 'Máquina Cadeira Flexora',
+          img: './img/e4.svg',
           sets: 3,
           reps: '12–15',
           defaultReps: '12',
@@ -332,6 +382,8 @@ window.APP_DATA = {
         {
           id: 'e5',
           name: 'Cadeira Abdutora',
+          machine: 'Máquina Cadeira Abdutora',
+          img: './img/e5.svg',
           sets: 3,
           reps: '15',
           defaultReps: '15',

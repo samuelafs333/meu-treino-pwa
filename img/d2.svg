@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#D95F2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <radialGradient id="muscleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F6B52" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0F6B52" stop-opacity="0.1"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#F5F6F3"/>
+
+  <ellipse cx="400" cy="515" rx="230" ry="12" fill="#E3E6DF"/>
+  <!-- Peck Deck machine frame -->
+  <rect x="315" y="105" width="170" height="405" rx="14" fill="none" stroke="#1E2421" stroke-width="14"/>
+  <rect x="348" y="195" width="104" height="235" rx="6" fill="#2A312E" opacity="0.22"/>
+  <!-- Weight stack plates -->
+  <rect x="356" y="340" width="88" height="140" rx="4" fill="#2A312E"/>
+  <!-- Machine arms (butterfly levers) -->
+  <path d="M 325 145 L 220 145 L 220 295" fill="none" stroke="#1E2421" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 475 145 L 580 145 L 580 295" fill="none" stroke="#1E2421" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="210" y="250" width="20" height="70" rx="8" fill="#353D39"/>
+  <rect x="570" y="250" width="20" height="70" rx="8" fill="#353D39"/>
+  <!-- Backrest & seat -->
+  <rect x="366" y="195" width="68" height="170" rx="14" fill="#232926"/>
+  <rect x="344" y="375" width="112" height="24" rx="10" fill="#232926"/>
+  <!-- Person front view seated -->
+  <circle cx="400" cy="186" r="30" fill="#D9B296" stroke="#1E2421" stroke-width="3"/>
+  <path d="M 372 178 C 376 150, 424 150, 428 178" fill="#3B332E"/>
+  <rect x="358" y="224" width="84" height="135" rx="22" fill="#3E4944"/>
+  <!-- Chest emerald highlight -->
+  <ellipse cx="400" cy="264" rx="38" ry="24" fill="url(#muscleGlow)"/>
+  <!-- Arms out gripping handles -->
+  <path d="M 358 248 L 285 268 L 228 282" fill="none" stroke="#D9B296" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 442 248 L 515 268 L 572 282" fill="none" stroke="#D9B296" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Legs seated -->
+  <path d="M 374 374 L 366 495" stroke="#2D3532" stroke-width="28" stroke-linecap="round"/>
+  <path d="M 426 374 L 434 495" stroke="#2D3532" stroke-width="28" stroke-linecap="round"/>
+  <!-- Curved inward fly arrows -->
+  <path d="M 240 338 Q 315 352 355 310" fill="none" stroke="#D95F2B" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <path d="M 560 338 Q 485 352 445 310" fill="none" stroke="#D95F2B" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+</svg>

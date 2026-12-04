@@ -401,11 +401,21 @@
         return `
           <article class="card exercise-card ${allDone ? 'all-done' : ''}">
             <div class="ex-header">
-              <h3 class="ex-name">${idx + 1}. ${ex.name}</h3>
+              <div class="ex-title-wrap">
+                <h3 class="ex-name">${idx + 1}. ${ex.name}</h3>
+                ${ex.machine ? `<p class="ex-machine">Aparelho: ${ex.machine}</p>` : ''}
+              </div>
+              ${ex.img ? `
+                <button type="button" class="ex-thumb-btn" data-open-guide="${ex.id}" aria-label="Ver aparelho e posição ideal de ${ex.name}">
+                  <img src="${ex.img}" alt="${ex.name}" loading="lazy">
+                  <span class="ex-thumb-zoom">Ver</span>
+                </button>
+              ` : ''}
             </div>
             <div class="ex-meta">
               <span class="tag">${ex.sets}x ${ex.reps}</span>
               <button type="button" class="tag rest-btn" data-manual-rest="${ex.rest}" data-name="${ex.name}">⏱ Descanso ${ex.rest}s</button>
+              ${ex.img ? `<button type="button" class="tag guide-btn" data-open-guide="${ex.id}">👁 Posição ideal</button>` : ''}
               ${tagsHtml}
             </div>
             <div class="cue-box"><strong>Coluna:</strong> ${ex.cue}</div>
@@ -464,6 +474,13 @@
     exList.querySelectorAll('[data-timed]').forEach((btn) => {
       btn.addEventListener('click', () => {
         startTimer(Number(btn.dataset.timed), `Segurar — ${btn.dataset.name}`);
+      });
+    });
+
+    exList.querySelectorAll('[data-open-guide]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = workout.exercises.find((e) => e.id === btn.dataset.openGuide);
+        if (target) openGuideModal(target);
       });
     });
 
@@ -814,6 +831,30 @@
     };
     reader.readAsText(file);
     e.target.value = '';
+  });
+
+  // Exercise Visual Guide Modal
+  const guideBackdrop = document.getElementById('guide-modal-backdrop');
+  const openGuideModal = (ex) => {
+    document.getElementById('guide-modal-title').textContent = ex.name;
+    document.getElementById('guide-modal-machine').textContent = ex.machine || 'Ilustração de execução';
+    const imgEl = document.getElementById('guide-modal-img');
+    imgEl.src = ex.img;
+    imgEl.alt = `Ilustração de ${ex.name}`;
+    document.getElementById('guide-modal-cue').innerHTML = `<strong>Posição ideal (Cervical &amp; Escoliose):</strong> ${ex.cue}`;
+    guideBackdrop.classList.add('open');
+  };
+
+  const closeGuideModal = () => {
+    guideBackdrop.classList.remove('open');
+  };
+
+  document.getElementById('guide-modal-close').addEventListener('click', closeGuideModal);
+  guideBackdrop.addEventListener('click', (e) => {
+    if (e.target === guideBackdrop) closeGuideModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && guideBackdrop.classList.contains('open')) closeGuideModal();
   });
 
   // Register Service Worker for offline PWA support

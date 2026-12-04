@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#D95F2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <radialGradient id="muscleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F6B52" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0F6B52" stop-opacity="0.1"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#F5F6F3"/>
+
+  <ellipse cx="400" cy="516" rx="235" ry="12" fill="#E3E6DF"/>
+  <!-- Machine frame behind -->
+  <rect x="315" y="108" width="170" height="398" rx="14" fill="none" stroke="#1E2421" stroke-width="14"/>
+  <rect x="356" y="346" width="88" height="148" rx="4" fill="#2A312E"/>
+  <!-- Backrest & seat -->
+  <rect x="366" y="182" width="68" height="176" rx="14" fill="#232926"/>
+  <rect x="342" y="362" width="116" height="24" rx="10" fill="#232926"/>
+  <!-- Outer knee pads -->
+  <rect x="242" y="368" width="26" height="62" rx="10" fill="#353D39"/>
+  <rect x="532" y="368" width="26" height="62" rx="10" fill="#353D39"/>
+  <line x1="268" y1="398" x2="342" y2="398" stroke="#1E2421" stroke-width="10"/>
+  <line x1="458" y1="398" x2="532" y2="398" stroke="#1E2421" stroke-width="10"/>
+  <!-- Person front view seated upright -->
+  <circle cx="400" cy="174" r="29" fill="#D9B296" stroke="#1E2421" stroke-width="3"/>
+  <path d="M 372 168 C 376 140, 424 140, 428 168" fill="#3B332E"/>
+  <rect x="358" y="216" width="84" height="142" rx="22" fill="#3E4944"/>
+  <!-- Hands gripping side handles -->
+  <path d="M 358 244 L 332 352" stroke="#D9B296" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 442 244 L 468 352" stroke="#D9B296" stroke-width="20" stroke-linecap="round"/>
+  <!-- Knees pushing outward against pads -->
+  <path d="M 376 362 L 284 398 L 284 494" fill="none" stroke="#2D3532" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 424 362 L 516 398 L 516 494" fill="none" stroke="#2D3532" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Outer hip / glute medius emerald highlight -->
+  <ellipse cx="348" cy="368" rx="26" ry="20" fill="url(#muscleGlow)"/>
+  <ellipse cx="452" cy="368" rx="26" ry="20" fill="url(#muscleGlow)"/>
+  <!-- Outward opening arrows -->
+  <line x1="226" y1="398" x2="178" y2="398" stroke="#D95F2B" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <line x1="574" y1="398" x2="622" y2="398" stroke="#D95F2B" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+</svg>

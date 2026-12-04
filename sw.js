@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meu-treino-v1';
+const CACHE_NAME = 'meu-treino-v2';
 const ASSETS = [
   './',
   './index.html',
@@ -9,7 +9,32 @@ const ASSETS = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
-  './icons/favicon.png'
+  './icons/favicon.png',
+  './img/a1.jpg',
+  './img/a2.jpg',
+  './img/a3.jpg',
+  './img/a4.jpg',
+  './img/a5.jpg',
+  './img/b1.jpg',
+  './img/b2.jpg',
+  './img/b3.jpg',
+  './img/b4.jpg',
+  './img/b5.jpg',
+  './img/b6.jpg',
+  './img/c0.jpg',
+  './img/c1.jpg',
+  './img/c2.jpg',
+  './img/c3.svg',
+  './img/c4.svg',
+  './img/d1.svg',
+  './img/d2.svg',
+  './img/d3.svg',
+  './img/d5.svg',
+  './img/e1.svg',
+  './img/e2.svg',
+  './img/e3.svg',
+  './img/e4.svg',
+  './img/e5.svg'
 ];
 
 self.addEventListener('install', (event) => {
