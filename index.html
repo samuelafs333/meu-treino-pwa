@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Meu Treino — Ritmo &amp; Coluna</title>
+  <meta name="description" content="Aplicativo pessoal de treino 5x/semana adaptado para cervical e escoliose, cronômetro de descanso, cardápio prático e controle de água.">
+  <meta name="theme-color" content="#0F6B52">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Meu Treino">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icons/favicon.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+    <header class="top-bar">
+      <div class="brand-group">
+        <h1>Meu Treino</h1>
+        <span class="brand-sub" id="header-subtitle">Ritmo &amp; Coluna · Fase 1</span>
+      </div>
+      <div class="top-actions">
+        <button id="btn-timer-toggle" class="icon-btn" type="button" aria-label="Abrir cronômetro de descanso">
+          <span id="timer-btn-label">⏱ Descanso</span>
+        </button>
+        <button id="btn-theme" class="icon-btn" type="button" aria-label="Alternar tema claro e escuro">☾</button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- ABA 1: TREINO -->
+      <section id="view-treino" class="view active" aria-label="Plano de Treinos">
+        <div id="weekend-banner" class="weekend-note" style="display:none;"></div>
+
+        <div class="week-header">
+          <span class="section-label">Semana Atual (Meta 4–5x)</span>
+          <span id="weekly-streak" class="streak-badge">0/5 treinos</span>
+        </div>
+
+        <div id="day-strip" class="day-strip" role="tablist" aria-label="Dias de treino"></div>
+
+        <div id="workout-hero" class="card workout-hero"></div>
+
+        <div class="card">
+          <button id="warmup-toggle" class="accordion-head" type="button" aria-expanded="false">
+            <span class="accordion-title">Aquecimento Padrão (5 min)</span>
+            <span id="warmup-pill" class="pill-mini">0/3</span>
+          </button>
+          <div id="warmup-list" class="warmup-list hidden"></div>
+        </div>
+
+        <div id="exercise-list"></div>
+        <div id="cardio-slot"></div>
+        <div id="finish-workout-slot"></div>
+      </section>
+
+      <!-- ABA 2: DIETA & ÁGUA -->
+      <section id="view-dieta" class="view" aria-label="Alimentação e Hidratação">
+        <div class="card">
+          <div class="water-header">
+            <div>
+              <span class="section-label">Água Hoje</span>
+              <div class="water-amount" id="water-readout">0 ml</div>
+              <div style="font-size:12px; color:var(--text-muted); margin-top:2px;" id="water-pct">Meta: 2.500 ml (0%)</div>
+            </div>
+            <div class="water-goal-pills" aria-label="Meta diária de água">
+              <button class="goal-pill" data-goal="2000" type="button">2.0L</button>
+              <button class="goal-pill" data-goal="2500" type="button">2.5L</button>
+              <button class="goal-pill" data-goal="3000" type="button">3.0L</button>
+            </div>
+          </div>
+          <div class="progress-track" style="margin-top:10px;">
+            <div id="water-bar" class="progress-fill water" style="width:0%"></div>
+          </div>
+          <div class="water-btns">
+            <button class="water-btn" data-add="200" type="button">+200</button>
+            <button class="water-btn" data-add="300" type="button">+300</button>
+            <button class="water-btn" data-add="500" type="button">+500</button>
+            <button class="water-btn undo" data-add="-200" type="button">-200</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="week-header" style="margin-bottom:0;">
+            <span class="section-label">Método do Prato &amp; Mão</span>
+            <span style="font-size:12px; color:var(--text-muted);">Meta: -2 kg (4–6 sem)</span>
+          </div>
+          <div id="plate-grid" class="plate-grid"></div>
+        </div>
+
+        <div class="week-header" style="margin-top:16px;">
+          <span class="section-label">Cardápio do Dia (Toque para trocar)</span>
+          <span id="meals-count" class="streak-badge">0/5</span>
+        </div>
+        <div id="meals-list"></div>
+
+        <div class="card" style="margin-top:14px;">
+          <div class="week-header" style="margin-bottom:8px;">
+            <span class="section-label">5 Hábitos de Ouro (-2 kg)</span>
+            <span id="habits-count" class="pill-mini">0/5</span>
+          </div>
+          <div id="habits-list" style="display:flex; flex-direction:column; gap:8px;"></div>
+        </div>
+      </section>
+
+      <!-- ABA 3: COLUNA & GUIA -->
+      <section id="view-coluna" class="view" aria-label="Segurança da Coluna e Configurações">
+        <div class="danger-box">
+          <strong>Sinal Vermelho (Pare imediatamente):</strong> se sentir dor aguda, choque, dormência ou formigamento irradiando para braços, mãos ou pescoço, interrompa o exercício na hora e avise seu médico ou fisioterapeuta.
+        </div>
+
+        <div class="card">
+          <span class="section-label">Regras de Ouro (Cervical + Escoliose)</span>
+          <div id="safety-rules-list" style="margin-top:6px;"></div>
+        </div>
+
+        <div class="card">
+          <span class="section-label">Evitar vs. Substituir na Academia</span>
+          <div id="avoid-list" style="margin-top:6px;"></div>
+        </div>
+
+        <div class="card">
+          <span class="section-label">Sua Fase Atual (8 Semanas)</span>
+          <div id="phases-list"></div>
+        </div>
+
+        <div class="card">
+          <span class="section-label">Seus Dados (100% no seu celular)</span>
+          <p style="font-size:13px; color:var(--text-muted); margin:6px 0 10px;">
+            Cargas, treinos e hidratação ficam salvos apenas no navegador deste aparelho. Ao começar uma nova semana, reinicie os checks mantendo suas cargas salvas.
+          </p>
+          <div class="btn-stack">
+            <button id="btn-new-week" class="btn-primary" type="button">Iniciar Nova Semana (Manter Cargas)</button>
+            <button id="btn-export" class="btn-secondary" type="button">Exportar Backup (JSON)</button>
+            <label class="btn-secondary" for="import-file" style="cursor:pointer;">Importar Backup (JSON)</label>
+            <input id="import-file" type="file" accept="application/json" style="display:none;">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- CRONÔMETRO FLUTUANTE -->
+    <aside id="timer-sheet" class="timer-sheet" aria-label="Cronômetro de descanso">
+      <div class="timer-top">
+        <div>
+          <div id="timer-clock" class="timer-clock">01:00</div>
+          <div id="timer-label" class="timer-label">Descanso entre séries</div>
+        </div>
+        <div class="timer-controls">
+          <button id="btn-timer-plus" class="t-btn" type="button">+15s</button>
+          <button id="btn-timer-play" class="t-btn accent" type="button">Iniciar</button>
+          <button id="btn-timer-close" class="t-btn" type="button" aria-label="Fechar cronômetro">✕</button>
+        </div>
+      </div>
+      <div class="timer-bar">
+        <div id="timer-bar-fill" class="timer-bar-fill" style="width:100%"></div>
+      </div>
+      <div class="timer-presets">
+        <button class="preset-pill" data-sec="30" type="button">30s</button>
+        <button class="preset-pill" data-sec="45" type="button">45s</button>
+        <button class="preset-pill" data-sec="60" type="button">60s</button>
+        <button class="preset-pill" data-sec="75" type="button">75s</button>
+        <button class="preset-pill" data-sec="90" type="button">90s</button>
+      </div>
+    </aside>
+
+    <!-- NAVEGAÇÃO INFERIOR -->
+    <nav class="bottom-nav" aria-label="Navegação principal">
+      <button class="nav-btn active" data-tab="treino" type="button">
+        <svg viewBox="0 0 24 24"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/></svg>
+        <span>Treino</span>
+      </button>
+      <button class="nav-btn" data-tab="dieta" type="button">
+        <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+        <span>Dieta &amp; Água</span>
+      </button>
+      <button class="nav-btn" data-tab="coluna" type="button">
+        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        <span>Coluna &amp; Guia</span>
+      </button>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

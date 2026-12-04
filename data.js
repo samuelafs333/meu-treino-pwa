@@ -1,0 +1,455 @@
+window.APP_DATA = {
+  warmup: [
+    { id: 'w1', text: '3 min de caminhada leve ou bicicleta ergométrica' },
+    { id: 'w2', text: '10 rotações lentas de ombro para trás (pescoço solto)' },
+    { id: 'w3', text: '10 retrações escapulares em pé (juntar e abaixar escápulas)' }
+  ],
+
+  workouts: [
+    {
+      id: 'A',
+      dayShort: 'Seg',
+      dayFull: 'Segunda-feira',
+      title: 'Costas (Postura) & Bíceps',
+      subtitle: 'Foco em dorsais, escápulas e estabilidade cervical',
+      duration: '50–55 min',
+      exercises: [
+        {
+          id: 'a1',
+          name: 'Puxada Frontal na Polia (Pegada Neutra/Supinada)',
+          sets: 3,
+          reps: '10–12',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Costas', 'Cervical segura'],
+          cue: 'Puxe até o topo do peito trazendo os cotovelos para baixo. Nunca atrás da nuca. Ombros longe das orelhas e olhar reto.'
+        },
+        {
+          id: 'a2',
+          name: 'Remada Máquina com Apoio no Peito',
+          sets: 3,
+          reps: '10–12',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Costas', 'Apoio de peito'],
+          cue: 'Peito firme no apoio (tira carga da coluna). Feche as escápulas atrás por 1s e volte devagar em 2–3s.'
+        },
+        {
+          id: 'a3',
+          name: 'Face Pull na Polia com Corda',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '15',
+          rest: 45,
+          tags: ['Postura', 'Escápulas'],
+          cue: 'Carga leve a moderada. Puxe em direção à testa abrindo os cotovelos sem tensionar ou encolher o pescoço.'
+        },
+        {
+          id: 'a4',
+          name: 'Pullover na Polia Alta (Corda ou Barra)',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Dorsais'],
+          cue: 'Tronco levemente inclinado, pescoço alinhado com a coluna (olhar na diagonal para o chão). Leve as mãos até a coxa.'
+        },
+        {
+          id: 'a5',
+          name: 'Rosca Alternada com Halteres (Sentado)',
+          sets: 3,
+          reps: '10–12 / braço',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Bíceps', 'Unilateral'],
+          cue: 'Costas e cabeça apoiadas no encosto do banco. Evite balançar o tronco ou compensar o lado da escoliose.'
+        }
+      ],
+      cardio: {
+        id: 'ca',
+        title: 'Cardio Final — 15 min',
+        detail: 'Caminhada inclinada na esteira (sem segurar nas alças), bicicleta ergométrica ou elíptico em ritmo confortável.'
+      }
+    },
+    {
+      id: 'B',
+      dayShort: 'Ter',
+      dayFull: 'Terça-feira',
+      title: 'Pernas (Quadríceps) & Core',
+      subtitle: 'Zero carga axial sobre a cervical',
+      duration: '50–55 min',
+      exercises: [
+        {
+          id: 'b1',
+          name: 'Leg Press 45° ou Horizontal',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '15',
+          rest: 75,
+          tags: ['Pernas', 'Cervical segura'],
+          cue: 'Zero carga sobre o pescoço. Mantenha cabeça, costas e quadril 100% apoiados no encosto durante todo o movimento.'
+        },
+        {
+          id: 'b2',
+          name: 'Agachamento Goblet (Haltere no Peito)',
+          sets: 3,
+          reps: '10–12',
+          defaultReps: '12',
+          rest: 75,
+          tags: ['Pernas', 'Sem barra no pescoço'],
+          cue: 'Substitui o agachamento com barra nas costas. Segure 1 haltere junto ao peito, abdômen firme e joelhos acompanhando os pés.'
+        },
+        {
+          id: 'b3',
+          name: 'Cadeira Extensora',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Quadríceps'],
+          cue: 'Costas e cabeça bem apoiadas. Controle a descida sem soltar o peso de uma vez.'
+        },
+        {
+          id: 'b4',
+          name: 'Panturrilha Sentado ou no Leg Press',
+          sets: 3,
+          reps: '15',
+          defaultReps: '15',
+          rest: 45,
+          tags: ['Panturrilha', 'Sem peso nos ombros'],
+          cue: 'Evita máquinas em pé com almofada nos ombros/cervical. Amplitude completa e controlada.'
+        },
+        {
+          id: 'b5',
+          name: 'Dead Bug (Inseto Morto)',
+          sets: 3,
+          reps: '8–10 / lado',
+          defaultReps: '10',
+          rest: 45,
+          noWeight: true,
+          tags: ['Core terapêutico', 'Cervical segura'],
+          cue: 'Cabeça apoiada no colchonete (use toalha dobrada se preferir). Estenda braço e perna opostos mantendo a lombar firme.'
+        },
+        {
+          id: 'b6',
+          name: 'Prancha Frontal (Chão ou Banco)',
+          sets: 3,
+          reps: '20–35s',
+          defaultReps: '25s',
+          timedSeconds: 25,
+          noWeight: true,
+          rest: 45,
+          tags: ['Core', 'Estabilidade'],
+          cue: 'Olhe para o chão entre as mãos (pescoço neutro, sem olhar para frente). Pode apoiar os joelhos ou usar um banco inclinado.'
+        }
+      ],
+      cardio: {
+        id: 'cb',
+        title: 'Cardio Final — 10 a 15 min',
+        detail: 'Bicicleta ergométrica ou caminhada leve para soltar as pernas e somar gasto calórico.'
+      }
+    },
+    {
+      id: 'C',
+      dayShort: 'Qua',
+      dayFull: 'Quarta-feira',
+      title: 'Cardio Zona 2 & Coluna',
+      subtitle: 'Queima de gordura sem impacto + estabilidade para escoliose',
+      duration: '45–50 min',
+      exercises: [
+        {
+          id: 'c0',
+          name: 'Cardio Zona 2 (30 a 35 min)',
+          sets: 1,
+          reps: '30–35 min',
+          defaultReps: '30 min',
+          noWeight: true,
+          rest: 60,
+          tags: ['Queima de gordura', 'Zero impacto'],
+          cue: 'Esteira inclinada (4–8%, 4,5–5,5 km/h), bicicleta ou elíptico. Ritmo moderado (esforço 6/10, consegue falar frases curtas).'
+        },
+        {
+          id: 'c1',
+          name: 'Bird-Dog (Perdigueiro em 4 Apoios)',
+          sets: 3,
+          reps: '8–10 / lado',
+          defaultReps: '10',
+          noWeight: true,
+          rest: 45,
+          tags: ['Coluna', 'Escoliose'],
+          cue: 'Olhar para o chão (pescoço alinhado). Estenda braço e perna opostos sem girar o quadril e segure 2 segundos no topo.'
+        },
+        {
+          id: 'c2',
+          name: 'Pallof Press na Polia (Anti-rotação)',
+          sets: 3,
+          reps: '10 / lado',
+          defaultReps: '10',
+          rest: 45,
+          tags: ['Ouro p/ Escoliose', 'Core'],
+          cue: 'De lado para a polia, empurre o pegador reto à frente do peito resistindo à força que tenta girar seu tronco. Comece pelo lado mais fraco.'
+        },
+        {
+          id: 'c3',
+          name: 'Prancha Lateral (Joelhos ou Estendida)',
+          sets: 3,
+          reps: '15–25s / lado',
+          defaultReps: '20s',
+          timedSeconds: 20,
+          noWeight: true,
+          rest: 45,
+          tags: ['Escoliose', 'Simetria'],
+          cue: 'Equilibra a musculatura lateral da coluna. Mantenha a cabeça alinhada com o tronco (não deixe tombar para baixo).'
+        },
+        {
+          id: 'c4',
+          name: 'Alongamento Peitoral + Rotação Torácica',
+          sets: 2,
+          reps: '30s / lado',
+          defaultReps: '30s',
+          timedSeconds: 30,
+          noWeight: true,
+          rest: 30,
+          tags: ['Mobilidade', 'Alívio cervical'],
+          cue: 'Alongue o peitoral na parede/batente e faça "Livro Aberto" deitado de lado. Alivia tensão anterior nos ombros e pescoço.'
+        }
+      ],
+      cardio: null
+    },
+    {
+      id: 'D',
+      dayShort: 'Qui',
+      dayFull: 'Quinta-feira',
+      title: 'Peito, Ombros Seguros & Tríceps',
+      subtitle: 'Empurrar com controle + equilíbrio postural',
+      duration: '50–55 min',
+      exercises: [
+        {
+          id: 'd1',
+          name: 'Supino Reto com Halteres ou Máquina',
+          sets: 3,
+          reps: '10–12',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Peito', 'Simetria'],
+          cue: 'Halteres ajudam na simetria da escoliose. Cabeça sempre apoiada no banco (não levante o pescoço) e ombros encaixados.'
+        },
+        {
+          id: 'd2',
+          name: 'Crucifixo Máquina (Peck Deck) ou Inclinado',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Peito'],
+          cue: 'Amplitude confortável sem projetar os ombros para frente. Costas e nuca relaxadas no apoio.'
+        },
+        {
+          id: 'd3',
+          name: 'Elevação Lateral com Halteres (Sentado)',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Ombros', 'Carga leve'],
+          cue: 'Carga leve! Suba apenas até a linha dos ombros (braços levemente à frente ~30°), sem encolher o trapézio/pescoço.'
+        },
+        {
+          id: 'd4',
+          name: 'Face Pull na Polia (Ativação Postural)',
+          sets: 2,
+          reps: '15',
+          defaultReps: '15',
+          rest: 45,
+          tags: ['Postura', 'Cervical segura'],
+          cue: 'Equilibra o treino de peito e protege ombros e cervical. Movimento controlado e ombros baixos.'
+        },
+        {
+          id: 'd5',
+          name: 'Tríceps na Polia com Corda',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Tríceps'],
+          cue: 'Cotovelos colados ao tronco, coluna neutra. Evite projetar a cabeça para frente ao fazer força.'
+        }
+      ],
+      cardio: {
+        id: 'cd',
+        title: 'Cardio Final — 15 min',
+        detail: 'Caminhada inclinada, bicicleta ergométrica ou elíptico em ritmo moderado.'
+      }
+    },
+    {
+      id: 'E',
+      dayShort: 'Sex',
+      dayFull: 'Sexta-feira',
+      title: 'Costas Unilateral, Posterior & Glúteos',
+      subtitle: '2º estímulo de costas focado em escoliose + base forte',
+      duration: '50–55 min',
+      exercises: [
+        {
+          id: 'e1',
+          name: 'Remada Unilateral com Haltere (Serrote)',
+          sets: 3,
+          reps: '10–12 / lado',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Estrela p/ Escoliose', 'Unilateral'],
+          cue: 'Apoie mão e joelho no banco. Comece SEMPRE pelo lado mais fraco e faça o mesmo no mais forte. Olhe para o banco (pescoço alinhado).'
+        },
+        {
+          id: 'e2',
+          name: 'Puxada Unilateral na Polia Alta',
+          sets: 3,
+          reps: '10–12 / lado',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Costas', 'Unilateral'],
+          cue: 'Sentado ou ajoelhado. Puxe o cotovelo em direção ao quadril mantendo o tronco reto e o ombro longe da orelha.'
+        },
+        {
+          id: 'e3',
+          name: 'Elevação Pélvica (Máquina ou Ponte)',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '15',
+          rest: 60,
+          tags: ['Glúteos', 'Protege a coluna'],
+          cue: 'Glúteos fortes sustentam toda a coluna. Mantenha o queixo levemente recolhido olhando para frente (não jogue a cabeça para trás).'
+        },
+        {
+          id: 'e4',
+          name: 'Cadeira Flexora',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Posterior', 'Cervical segura'],
+          cue: 'Preferível à mesa flexora por manter o pescoço relaxado no apoio. Controle a volta do movimento.'
+        },
+        {
+          id: 'e5',
+          name: 'Cadeira Abdutora',
+          sets: 3,
+          reps: '15',
+          defaultReps: '15',
+          rest: 45,
+          tags: ['Glúteo médio', 'Estabilidade'],
+          cue: 'Fortalece o glúteo médio, estabilizando o quadril e a base da coluna vertebral.'
+        }
+      ],
+      cardio: {
+        id: 'ce',
+        title: 'Cardio Final — 15 min',
+        detail: 'Caminhada inclinada ou bicicleta ergométrica para fechar a semana com chave de ouro.'
+      }
+    }
+  ],
+
+  plateGuide: [
+    { icon: '🥗', label: '50% do prato', desc: 'Saladas e legumes variados (volume e fibras)' },
+    { icon: '🥩', label: '1 palma da mão', desc: 'Proteína magra em toda refeição principal' },
+    { icon: '🍚', label: '1 punho fechado', desc: 'Carboidrato de qualidade (arroz, feijão, batata)' },
+    { icon: '🫒', label: '1 polegar', desc: 'Gordura boa (azeite, abacate ou castanhas)' }
+  ],
+
+  meals: [
+    {
+      id: 'm1',
+      name: 'Café da Manhã',
+      time: 'Energia + Proteína',
+      options: [
+        '2–3 ovos mexidos + 1–2 fatias de pão integral + café/chá sem açúcar',
+        '1 iogurte natural/proteico sem açúcar + 2 col. sopa aveia + 1 fruta',
+        'Crepioca (2 ovos + 2 col. tapioca) com frango ou queijo minas + 1 fruta'
+      ]
+    },
+    {
+      id: 'm2',
+      name: 'Almoço',
+      time: 'Método do Prato',
+      options: [
+        '50% salada/legumes + 1 palma de frango grelhado + 3–4 col. arroz + 1 concha pequena de feijão',
+        '50% legumes assados/refogados + 1 palma de peixe ou patinho moído + 1 punho de batata',
+        'Prato executivo: salada farta antes + carne magra grelhada (sem empanar) + arroz e feijão moderados'
+      ]
+    },
+    {
+      id: 'm3',
+      name: 'Lanche / Pré-Treino',
+      time: '45–90 min antes da academia',
+      options: [
+        '1 fruta (banana ou maçã) + 1 iogurte proteico ou 1 dose de whey',
+        'Sanduíche de pão integral com frango desfiado ou atum + tomate/alface',
+        '2 ovos cozidos ou queijo minas frescal + 1 fruta ou 2 torradas integrais'
+      ]
+    },
+    {
+      id: 'm4',
+      name: 'Jantar',
+      time: 'Leve e Proteico',
+      options: [
+        'Omelete de 2–3 ovos com legumes + salada grande com 1 fio de azeite',
+        'Base do almoço com menos carboidrato: 50% salada/legumes + 1 palma proteína + ½ punho arroz/batata',
+        'Wrap integral ou tapioca fina com frango/carne magra desfiada + bastante salada'
+      ]
+    },
+    {
+      id: 'm5',
+      name: 'Ceia (Opcional)',
+      time: 'Apenas se sentir fome',
+      options: [
+        '1 iogurte natural/desnatado ou chá calmante + 1 fruta leve (morango, kiwi, melão)',
+        '1 copo de leite desnatado ou 1 fatia pequena de queijo branco',
+        'Gelatina zero ou chá sem açúcar'
+      ]
+    }
+  ],
+
+  habits: [
+    { id: 'h1', title: 'Zero calorias líquidas', desc: 'Sem refrigerante comum, sucos adoçados ou excesso de açúcar no café' },
+    { id: 'h2', title: 'Proteína em todas as refeições', desc: 'Garante saciedade e fortalece a musculatura das costas' },
+    { id: 'h3', title: 'Metade do prato de vegetais', desc: 'Almoço e jantar com volume e poucas calorias' },
+    { id: 'h4', title: 'Água na meta (2–3L)', desc: 'Reduz falsa fome e hidrata os discos da coluna' },
+    { id: 'h5', title: 'Sono de 7–8 horas', desc: 'Controla apetite e recupera músculos e cervical' }
+  ],
+
+  safetyRules: [
+    { title: 'Ombros longe das orelhas', text: 'Abaixe suavemente os ombros antes de puxadas, remadas e elevações. Nunca encolha o pescoço.' },
+    { title: 'Pescoço neutro sempre', text: 'Olhar alinhado com o tronco — não olhe para o teto em remadas ou pranchas e não empurre o queixo para frente.' },
+    { title: 'Unilateral: lado mais fraco primeiro', text: 'Na escoliose, comece pelo lado menos forte/coordenado e iguale peso e repetições no outro lado.' },
+    { title: 'Apoio de peito e encosto', text: 'Use encostos e apoios para tirar carga desnecessária da coluna e isolar as costas com segurança.' },
+    { title: 'Respiração contínua', text: 'Solte o ar no esforço e inspire na volta. Evite prender o ar com força (aumenta tensão cervical).' }
+  ],
+
+  avoidList: [
+    { avoid: 'Puxada ou desenvolvimento atrás da nuca', replace: 'Puxada frontal neutra/supinada e Face Pull' },
+    { avoid: 'Agachamento livre com barra no pescoço', replace: 'Agachamento Goblet (haltere no peito) e Leg Press' },
+    { avoid: 'Encolhimento pesado (shrugs) e Remada alta', replace: 'Face Pull, Remada apoiada e Elevação lateral leve' },
+    { avoid: 'Abdominal tradicional puxando a cabeça', replace: 'Dead Bug, Bird-Dog, Prancha e Pallof Press' },
+    { avoid: 'Panturrilha em pé com peso nos ombros', replace: 'Panturrilha sentado ou no Leg Press' }
+  ],
+
+  phases: [
+    {
+      id: 'p1',
+      label: 'Semanas 1–2',
+      name: 'Adaptação e Técnica',
+      desc: 'Cargas leves a moderadas (sobrando 3–4 repetições). Se houver muito cansaço muscular, faça 2 séries em vez de 3. Meta: sair bem e criar o ritmo.'
+    },
+    {
+      id: 'p2',
+      label: 'Semanas 3–4',
+      name: 'Ritmo e Consistência',
+      desc: 'Complete as 3 séries de todos os exercícios com técnica limpa. Foco em cumprir 4 a 5 treinos na semana e manter a regra 80/20 na alimentação.'
+    },
+    {
+      id: 'p3',
+      label: 'Semanas 5–8',
+      name: 'Evolução de Carga',
+      desc: 'Quando fizer o topo das repetições (ex: 3x12 ou 3x15) com postura perfeita e zero tensão cervical, suba o peso no menor incremento (+1 a 2 kg).'
+    }
+  ]
+};
