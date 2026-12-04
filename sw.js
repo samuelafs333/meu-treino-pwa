@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meu-treino-v4';
+const CACHE_NAME = 'meu-treino-v5';
 const ASSETS = [
   './',
   './index.html',
@@ -15,7 +15,7 @@ const ASSETS = [
   './img/a3.jpg',
   './img/a4.jpg',
   './img/a5.jpg',
-  './img/a6.svg',
+  './img/a6.jpg',
   './img/b1.jpg',
   './img/b2.jpg',
   './img/b3.jpg',
@@ -26,18 +26,18 @@ const ASSETS = [
   './img/c0.jpg',
   './img/c1.jpg',
   './img/c2.jpg',
-  './img/c3.svg',
-  './img/c4.svg',
-  './img/d1.svg',
-  './img/d2.svg',
-  './img/d3.svg',
-  './img/d5.svg',
-  './img/e1.svg',
-  './img/e2.svg',
-  './img/e3.svg',
-  './img/e4.svg',
-  './img/e5.svg',
-  './img/e6.svg'
+  './img/c3.jpg',
+  './img/c4.jpg',
+  './img/d1.jpg',
+  './img/d2.jpg',
+  './img/d3.jpg',
+  './img/d5.jpg',
+  './img/e1.jpg',
+  './img/e2.jpg',
+  './img/e3.jpg',
+  './img/e4.jpg',
+  './img/e5.jpg',
+  './img/e6.jpg'
 ];
 
 self.addEventListener('install', (event) => {
