@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meu-treino-v6';
+const CACHE_NAME = 'meu-treino-v7';
 const ASSETS = [
   './',
   './index.html',
@@ -22,7 +22,7 @@ const ASSETS = [
   './img/b4.jpg',
   './img/b5.jpg',
   './img/b6.jpg',
-  './img/b7.svg',
+  './img/b7.jpg',
   './img/c0.jpg',
   './img/c1.jpg',
   './img/c2.jpg',

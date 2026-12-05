@@ -137,7 +137,7 @@ window.APP_DATA = {
           id: 'b7',
           name: 'Glúteo na Polia Baixa (Coice c/ Tornozeleira)',
           machine: 'Cross Over / Polia Baixa + Tornozeleira',
-          img: './img/b7.svg',
+          img: './img/b7.jpg',
           suggestedLoad: '5–10 kg (1–2 placas)',
           sets: 3,
           reps: '12–15 / lado',
@@ -548,71 +548,79 @@ window.APP_DATA = {
   ],
 
   plateGuide: [
-    { icon: '🥗', label: '50% do prato', desc: 'Saladas e legumes variados (volume e fibras)' },
-    { icon: '🥩', label: '1 palma da mão', desc: 'Proteína magra em toda refeição principal' },
-    { icon: '🍚', label: '1 punho fechado', desc: 'Carboidrato de qualidade (arroz, feijão, batata)' },
-    { icon: '🫒', label: '1 polegar', desc: 'Gordura boa (azeite, abacate ou castanhas)' }
+    { icon: '🥗', label: '1º — 50% Fibras', desc: 'Coma a salada/legumes primeiro para frear a glicose' },
+    { icon: '🥩', label: '2º — 1 palma Proteína', desc: 'Frango, peixe, carne magra ou ovos (saciedade e músculo)' },
+    { icon: '🫘', label: '3º — Carbo Inteligente', desc: '½ a 1 punho por último (feijão, arroz integral, batata-doce)' },
+    { icon: '🫒', label: '1 polegar Gordura Boa', desc: 'Azeite, abacate, chia ou castanhas (reduz pico glicêmico)' }
   ],
 
   meals: [
     {
       id: 'm1',
       name: 'Café da Manhã',
-      time: 'Energia + Proteína',
+      time: 'Zero Pico Glicêmico · Sem açúcar',
       options: [
-        '2–3 ovos mexidos + 1–2 fatias de pão integral + café/chá sem açúcar',
-        '1 iogurte natural/proteico sem açúcar + 2 col. sopa aveia + 1 fruta',
-        'Crepioca (2 ovos + 2 col. tapioca) com frango ou queijo minas + 1 fruta'
+        '2–3 ovos mexidos c/ espinafre/tomate + 1 fatia de pão 100% integral (sem açúcar) + café ou chá puro',
+        '1 iogurte natural/proteico ZERO açúcar + 2 col. aveia em flocos + 1 col. chia/linhaça + morangos ou kiwi',
+        'Panqueca de aveia (2 ovos + 2 col. farelo de aveia + 1 col. chá chia) c/ frango ou queijo minas + café sem açúcar'
       ]
     },
     {
       id: 'm2',
       name: 'Almoço',
-      time: 'Método do Prato',
+      time: 'Ordem: 1º Salada → 2º Proteína → 3º Carbo',
       options: [
-        '50% salada/legumes + 1 palma de frango grelhado + 3–4 col. arroz + 1 concha pequena de feijão',
-        '50% legumes assados/refogados + 1 palma de peixe ou patinho moído + 1 punho de batata',
-        'Prato executivo: salada farta antes + carne magra grelhada (sem empanar) + arroz e feijão moderados'
+        '50% salada/legumes (comer 1º!) + 1 palma de frango grelhado + 2–3 col. arroz integral + 1 concha de feijão ou lentilha',
+        '50% legumes (brócolis, abobrinha, couve-flor) + 1 palma de peixe ou patinho moído + 1 punho pequeno de batata-doce ou abóbora',
+        'Prato executivo inteligente: começar por 1 prato fundo de salada c/ azeite + carne magra grelhada + feijão + pouco arroz'
       ]
     },
     {
       id: 'm3',
       name: 'Lanche / Pré-Treino',
-      time: '45–90 min antes da academia',
+      time: '45–90 min antes · Nunca fruta sozinha',
       options: [
-        '1 fruta (banana ou maçã) + 1 iogurte proteico ou 1 dose de whey',
-        'Sanduíche de pão integral com frango desfiado ou atum + tomate/alface',
-        '2 ovos cozidos ou queijo minas frescal + 1 fruta ou 2 torradas integrais'
+        '1 maçã c/ casca (ou pera) + 1 iogurte natural/proteico ZERO açúcar + 1 col. chá de chia (ou 1 dose de whey zero)',
+        'Sanduíche de pão 100% integral (1–2 fatias) c/ frango desfiado ou atum + queijo minas + alface/tomate',
+        '2 ovos cozidos + 1 punhado pequeno de castanhas/amendoim sem sal + morangos, kiwi ou ameixa'
       ]
     },
     {
       id: 'm4',
       name: 'Jantar',
-      time: 'Leve e Proteico',
+      time: 'Baixa Carga Glicêmica à Noite',
       options: [
-        'Omelete de 2–3 ovos com legumes + salada grande com 1 fio de azeite',
-        'Base do almoço com menos carboidrato: 50% salada/legumes + 1 palma proteína + ½ punho arroz/batata',
-        'Wrap integral ou tapioca fina com frango/carne magra desfiada + bastante salada'
+        'Omelete de 2–3 ovos c/ legumes e queijo branco + salada grande com azeite e sementes (chia/abóbora)',
+        '50% salada/legumes + 1 palma de frango, peixe ou carne magra + ½ punho de abóbora cabotiá, feijão ou legumes',
+        'Wrap 100% integral rico em fibras (ou folha de couve/alface) recheado c/ frango ou carne moída magra + salada'
       ]
     },
     {
       id: 'm5',
       name: 'Ceia (Opcional)',
-      time: 'Apenas se sentir fome',
+      time: 'Apenas se houver fome real',
       options: [
-        '1 iogurte natural/desnatado ou chá calmante + 1 fruta leve (morango, kiwi, melão)',
-        '1 copo de leite desnatado ou 1 fatia pequena de queijo branco',
-        'Gelatina zero ou chá sem açúcar'
+        '1 iogurte natural ZERO açúcar + 1 col. chá de chia ou canela em pó',
+        '1 fatia pequena de queijo branco ou 4–5 castanhas/amêndoas + chá de camomila sem açúcar',
+        '2–3 col. sopa de abacate com canela ou chá calmante sem açúcar'
       ]
     }
   ],
 
   habits: [
-    { id: 'h1', title: 'Zero calorias líquidas', desc: 'Sem refrigerante comum, sucos adoçados ou excesso de açúcar no café' },
-    { id: 'h2', title: 'Proteína em todas as refeições', desc: 'Garante saciedade e fortalece a musculatura das costas' },
-    { id: 'h3', title: 'Metade do prato de vegetais', desc: 'Almoço e jantar com volume e poucas calorias' },
-    { id: 'h4', title: 'Água na meta (2–3L)', desc: 'Reduz falsa fome e hidrata os discos da coluna' },
-    { id: 'h5', title: 'Sono de 7–8 horas', desc: 'Controla apetite e recupera músculos e cervical' }
+    { id: 'h1', title: 'Zero açúcar livre e sucos', desc: 'Sem refrigerante comum, doces, açúcar no café ou sucos de fruta (mesmo naturais)' },
+    { id: 'h2', title: 'Ordem do prato (Fibras → Proteína → Carbo)', desc: 'Comer salada/legumes primeiro reduz drasticamente o pico de glicose' },
+    { id: 'h3', title: 'Nunca carboidrato ou fruta sozinhos', desc: 'Sempre combinar com proteína (ovos/iogurte/frango) ou fibras (chia/aveia/castanhas)' },
+    { id: 'h4', title: 'Água na meta (2–3L)', desc: 'Ajuda no controle da glicemia, reduz falsa fome e hidrata os discos da coluna' },
+    { id: 'h5', title: 'Sono 7–8h + caminhada pós-refeição', desc: 'Dormir bem melhora a insulina; 10–15 min andando após comer baixa a glicemia' }
+  ],
+
+  glycemicSwaps: [
+    { avoid: 'Suco de fruta (mesmo natural) ou refrigerante comum', replace: 'Água c/ limão, chás sem açúcar ou fruta inteira com proteína/fibra' },
+    { avoid: 'Tapioca pura, pão francês ou biscoitos', replace: 'Panqueca de farelo de aveia + ovo + chia, ou pão 100% integral' },
+    { avoid: 'Fruta isolada em jejum ou no lanche (ex: só banana)', replace: 'Maçã c/ casca, morango, kiwi, pera ou abacate + iogurte zero ou castanhas' },
+    { avoid: 'Açúcar refinado/mascavo/mel no café e molhos doces', replace: 'Café puro, canela, limão e ervas; ler rótulos (evitar açúcar, xarope, maltodextrina)' },
+    { avoid: 'Jantar pesado em massas brancas ou arroz sozinho', replace: 'Salada farta + proteína magra + legumes ou pequena porção de feijão/abóbora' }
   ],
 
   safetyRules: [

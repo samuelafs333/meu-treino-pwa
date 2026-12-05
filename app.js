@@ -652,6 +652,20 @@
         renderDieta();
       });
     });
+
+    const swapsEl = document.getElementById('glycemic-swaps-list');
+    if (swapsEl && !swapsEl.hasChildNodes() && DATA.glycemicSwaps) {
+      swapsEl.innerHTML = DATA.glycemicSwaps
+        .map(
+          (row) => `
+          <div class="swap-item">
+            <div class="swap-bad">✕ Evitar: ${row.avoid}</div>
+            <div class="swap-good">✓ Preferir: ${row.replace}</div>
+          </div>
+        `
+        )
+        .join('');
+    }
   };
 
   // Render: Tab 3 (Coluna & Guia)
