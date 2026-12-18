@@ -161,17 +161,17 @@ window.APP_DATA = {
         },
         {
           id: 'b5',
-          name: 'Dead Bug (Inseto Morto)',
-          machine: 'Colchonete (Solo)',
+          name: 'Elevação de Joelhos na Cadeira Romana',
+          machine: 'Cadeira Romana (Apoio de Antebraços)',
           img: './img/b5.jpg',
           suggestedLoad: 'Peso do corpo (controle lento)',
           sets: 3,
-          reps: '8–10 / lado',
+          reps: '10–12',
           defaultReps: '10',
           rest: 45,
           noWeight: true,
-          tags: ['Core terapêutico', 'Cervical segura'],
-          cue: 'Cabeça apoiada no colchonete (use toalha dobrada se preferir). Estenda braço e perna opostos mantendo a lombar firme.'
+          tags: ['Core', 'Sem colchonete'],
+          cue: 'Costas totalmente apoiadas no encosto e ombros firmes longe das orelhas (não afunde o pescoço). Suba os joelhos devagar sem balançar o corpo.'
         },
         {
           id: 'b6',
@@ -299,17 +299,17 @@ window.APP_DATA = {
         },
         {
           id: 'c1',
-          name: 'Bird-Dog (Perdigueiro em 4 Apoios)',
-          machine: 'Colchonete (Solo)',
+          name: 'Extensão de Tronco no Banco Romano (Controlada)',
+          machine: 'Banco Romano 45° (Lombar/Posterior)',
           img: './img/c1.jpg',
-          suggestedLoad: 'Peso do corpo (pausa de 2s)',
+          suggestedLoad: 'Peso do corpo (mãos no peito)',
           sets: 3,
-          reps: '8–10 / lado',
-          defaultReps: '10',
+          reps: '10–12',
+          defaultReps: '12',
           noWeight: true,
           rest: 45,
-          tags: ['Coluna', 'Escoliose'],
-          cue: 'Olhar para o chão (pescoço alinhado). Estenda braço e perna opostos sem girar o quadril e segure 2 segundos no topo.'
+          tags: ['Coluna', 'Sem colchonete'],
+          cue: 'Suba apenas até o corpo formar uma linha reta (sem arquear demais a lombar). Olhar neutro acompanhando o tronco — nunca levante o queixo.'
         },
         {
           id: 'c2',
@@ -326,23 +326,21 @@ window.APP_DATA = {
         },
         {
           id: 'c3',
-          name: 'Prancha Lateral (Joelhos ou Estendida)',
-          machine: 'Colchonete (Solo)',
+          name: 'Caminhada Unilateral c/ 1 Haltere (Suitcase Carry)',
+          machine: '1 Haltere Livre (Em Pé / Caminhada)',
           img: './img/c3.jpg',
-          suggestedLoad: 'Peso do corpo (15–25s/lado)',
+          suggestedLoad: '6–12 kg (1 haltere por vez)',
           sets: 3,
-          reps: '15–25s / lado',
-          defaultReps: '20s',
-          timedSeconds: 20,
-          noWeight: true,
+          reps: '25–30s / lado',
+          defaultReps: '30s',
           rest: 45,
-          tags: ['Escoliose', 'Simetria'],
-          cue: 'Equilibra a musculatura lateral da coluna. Mantenha a cabeça alinhada com o tronco (não deixe tombar para baixo).'
+          tags: ['Ouro p/ Escoliose', 'Sem colchonete'],
+          cue: 'Segure 1 haltere em uma mão só e caminhe devagar (ou marche parado) mantendo os dois ombros 100% nivelados, sem inclinar o tronco para o lado do peso.'
         },
         {
           id: 'c4',
-          name: 'Alongamento Peitoral + Rotação Torácica',
-          machine: 'Colchonete + Toalha dobrada sob a cabeça',
+          name: 'Alongamento Peitoral em Pé (Coluna ou Parede)',
+          machine: 'Coluna do Cross Over ou Parede (Em Pé)',
           img: './img/c4.jpg',
           suggestedLoad: 'Sem carga (mobilidade suave)',
           sets: 2,
@@ -352,7 +350,7 @@ window.APP_DATA = {
           noWeight: true,
           rest: 30,
           tags: ['Mobilidade', 'Alívio cervical'],
-          cue: 'Alongue o peitoral na parede/batente e faça "Livro Aberto" deitado de lado. Alivia tensão anterior nos ombros e pescoço.'
+          cue: 'Apoie antebraço e palma na coluna do aparelho na altura do ombro e gire suavemente o peito para abrir a postura. Pescoço neutro e ombros baixos.'
         }
       ],
       cardio: null
@@ -394,7 +392,7 @@ window.APP_DATA = {
         {
           id: 'e3',
           name: 'Elevação Pélvica (Máquina ou Ponte)',
-          machine: 'Máquina de Elevação Pélvica ou Banco + Colchonete',
+          machine: 'Máquina de Elevação Pélvica ou Banco',
           img: './img/e3.jpg',
           suggestedLoad: 'Peso do corpo ou 10–20 kg',
           sets: 3,
@@ -525,8 +523,8 @@ window.APP_DATA = {
         },
         {
           id: 'f6',
-          name: 'Alongamento Peitoral + Rotação Torácica',
-          machine: 'Colchonete + Toalha dobrada sob a cabeça',
+          name: 'Alongamento Peitoral em Pé (Coluna ou Parede)',
+          machine: 'Coluna do Cross Over ou Parede (Em Pé)',
           img: './img/c4.jpg',
           suggestedLoad: 'Sem carga (soltura semanal)',
           sets: 2,
@@ -536,7 +534,7 @@ window.APP_DATA = {
           noWeight: true,
           rest: 30,
           tags: ['Mobilidade', 'Alívio cervical'],
-          cue: 'Fecha a semana abrindo o peito e aliviando qualquer tensão acumulada nos ombros e cervical.'
+          cue: 'Fecha a semana em pé apoiando o antebraço na coluna do aparelho para abrir o peito e aliviar qualquer tensão nos ombros e cervical.'
         }
       ],
       cardio: {
@@ -635,7 +633,7 @@ window.APP_DATA = {
     { avoid: 'Puxada ou desenvolvimento atrás da nuca', replace: 'Puxada frontal neutra/supinada e Face Pull' },
     { avoid: 'Agachamento livre com barra no pescoço', replace: 'Agachamento Goblet (haltere no peito) e Leg Press' },
     { avoid: 'Encolhimento pesado (shrugs) e Remada alta', replace: 'Face Pull, Remada apoiada e Elevação lateral leve' },
-    { avoid: 'Abdominal tradicional puxando a cabeça', replace: 'Dead Bug, Bird-Dog, Prancha e Pallof Press' },
+    { avoid: 'Abdominal tradicional puxando a cabeça', replace: 'Cadeira Romana, Banco Romano, Prancha Frontal, Pallof Press e Suitcase Carry' },
     { avoid: 'Panturrilha em pé com peso nos ombros', replace: 'Panturrilha sentado ou no Leg Press' }
   ],
 
