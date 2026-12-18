@@ -36,7 +36,10 @@
 
         <div class="week-header">
           <span class="section-label">Semana Atual (Meta 5–6x)</span>
-          <span id="weekly-streak" class="streak-badge">0/6 treinos</span>
+          <div class="week-header-actions">
+            <span id="weekly-streak" class="streak-badge">0/6 treinos</span>
+            <button id="btn-reset-week-top" class="reset-pill-btn" type="button" aria-label="Resetar tarefas da semana mantendo cargas">↺ Reset semanal</button>
+          </div>
         </div>
 
         <div id="day-strip" class="day-strip" role="tablist" aria-label="Dias de treino"></div>
@@ -208,6 +211,29 @@
           <span><span class="legend-dot" style="background:#D95F2B;"></span>Direção do movimento</span>
         </div>
         <div id="guide-modal-cue" class="cue-box" style="margin-top:0;"></div>
+      </div>
+    </div>
+
+    <!-- MODAL CONFIRMAÇÃO DE RESET SEMANAL -->
+    <div id="reset-modal-backdrop" class="guide-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="reset-modal-title">
+      <div class="guide-modal">
+        <div class="guide-modal-head">
+          <div>
+            <h2 id="reset-modal-title" class="guide-modal-title">Resetar semana?</h2>
+            <span class="guide-modal-machine">Apenas tarefas marcadas</span>
+          </div>
+          <button id="reset-modal-close" class="t-btn" type="button" aria-label="Fechar confirmação">✕</button>
+        </div>
+        <p style="font-size:13.5px; color:var(--text-muted); margin:0 0 10px; line-height:1.45;">
+          Isso vai desmarcar todos os <strong>treinos concluídos (A–F)</strong>, <strong>séries feitas</strong>, <strong>aquecimento</strong> e <strong>cardios finais</strong> para você começar uma nova semana do zero.
+        </p>
+        <div class="reset-keep-box">
+          <strong>✓ Suas cargas (kg) não serão apagadas:</strong> todos os pesos e repetições salvos em cada exercício continuam guardados.
+        </div>
+        <div class="reset-modal-actions">
+          <button id="btn-reset-cancel" class="btn-secondary" type="button">Cancelar</button>
+          <button id="btn-reset-confirm" class="btn-primary" type="button" style="margin-top:0;">Sim, resetar</button>
+        </div>
       </div>
     </div>
 

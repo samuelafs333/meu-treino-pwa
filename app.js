@@ -785,24 +785,12 @@
     });
   });
 
-  // New week reset (keeps weights!) with 2-tap safety confirmation
-  let confirmWeekTimer = null;
-  let confirmWeekArmed = false;
-  const newWeekBtn = document.getElementById('btn-new-week');
-  newWeekBtn.addEventListener('click', () => {
-    if (!confirmWeekArmed) {
-      confirmWeekArmed = true;
-      newWeekBtn.textContent = 'Toque novamente para confirmar nova semana';
-      clearTimeout(confirmWeekTimer);
-      confirmWeekTimer = setTimeout(() => {
-        confirmWeekArmed = false;
-        newWeekBtn.textContent = 'Iniciar Nova Semana (Manter Cargas)';
-      }, 4000);
-      return;
-    }
-    confirmWeekArmed = false;
-    clearTimeout(confirmWeekTimer);
-    newWeekBtn.textContent = 'Iniciar Nova Semana (Manter Cargas)';
+  // Weekly reset modal (unchecks completed tasks only; keeps all logged weights & reps!)
+  const resetBackdrop = document.getElementById('reset-modal-backdrop');
+  const openResetModal = () => resetBackdrop.classList.add('open');
+  const closeResetModal = () => resetBackdrop.classList.remove('open');
+
+  const performWeeklyReset = () => {
     state.completedWorkouts = {};
     state.cardioDone = {};
     state.warmupDone = {};
@@ -811,7 +799,20 @@
     });
     saveState();
     renderTreino();
-    showToast('Nova semana iniciada! Suas cargas foram mantidas.');
+    closeResetModal();
+    showToast('Semana resetada! Tarefas desmarcadas e cargas mantidas.');
+  };
+
+  document.getElementById('btn-reset-week-top').addEventListener('click', openResetModal);
+  document.getElementById('btn-new-week').addEventListener('click', openResetModal);
+  document.getElementById('reset-modal-close').addEventListener('click', closeResetModal);
+  document.getElementById('btn-reset-cancel').addEventListener('click', closeResetModal);
+  document.getElementById('btn-reset-confirm').addEventListener('click', performWeeklyReset);
+  resetBackdrop.addEventListener('click', (e) => {
+    if (e.target === resetBackdrop) closeResetModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && resetBackdrop.classList.contains('open')) closeResetModal();
   });
 
   // Export backup
