@@ -326,31 +326,29 @@ window.APP_DATA = {
         },
         {
           id: 'c3',
-          name: 'Caminhada Unilateral c/ 1 Haltere (Suitcase Carry)',
-          machine: '1 Haltere Livre (Em Pé / Caminhada)',
+          name: 'Abdominal Máquina Sentado (Controlado)',
+          machine: 'Máquina de Abdominal Sentado (c/ Encosto)',
           img: './img/c3.jpg',
-          suggestedLoad: '6–12 kg (1 haltere por vez)',
+          suggestedLoad: '15–25 kg (2–4 placas)',
           sets: 3,
-          reps: '25–30s / lado',
-          defaultReps: '30s',
+          reps: '12–15',
+          defaultReps: '15',
           rest: 45,
-          tags: ['Ouro p/ Escoliose', 'Sem colchonete'],
-          cue: 'Segure 1 haltere em uma mão só e caminhe devagar (ou marche parado) mantendo os dois ombros 100% nivelados, sem inclinar o tronco para o lado do peso.'
+          tags: ['Core', 'Máquina guiada'],
+          cue: 'Costas apoiadas e cabeça neutra acompanhando o tronco (nunca puxe o pescoço para frente). Solte o ar contraindo o abdômen de forma curta e controlada.'
         },
         {
           id: 'c4',
-          name: 'Alongamento Peitoral em Pé (Coluna ou Parede)',
-          machine: 'Coluna do Cross Over ou Parede (Em Pé)',
+          name: 'Crucifixo Inverso na Máquina (Peck Deck Invertido)',
+          machine: 'Máquina Peck Deck Invertido (Apoio no Peito)',
           img: './img/c4.jpg',
-          suggestedLoad: 'Sem carga (mobilidade suave)',
-          sets: 2,
-          reps: '30s / lado',
-          defaultReps: '30s',
-          timedSeconds: 30,
-          noWeight: true,
-          rest: 30,
-          tags: ['Mobilidade', 'Alívio cervical'],
-          cue: 'Apoie antebraço e palma na coluna do aparelho na altura do ombro e gire suavemente o peito para abrir a postura. Pescoço neutro e ombros baixos.'
+          suggestedLoad: '10–15 kg (2–3 placas — leve)',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '12',
+          rest: 45,
+          tags: ['Postura & Escápulas', 'Máquina guiada'],
+          cue: 'Peito firme no apoio (zero carga na coluna). Abra os braços para trás fechando as escápulas, mantendo ombros baixos longe das orelhas — excelente para postura e cervical!'
         }
       ],
       cardio: null
@@ -391,16 +389,16 @@ window.APP_DATA = {
         },
         {
           id: 'e3',
-          name: 'Elevação Pélvica (Máquina ou Ponte)',
-          machine: 'Máquina de Elevação Pélvica ou Banco',
+          name: 'Elevação Pélvica na Máquina (Glute Drive)',
+          machine: 'Máquina de Elevação Pélvica (Glute Drive)',
           img: './img/e3.jpg',
-          suggestedLoad: 'Peso do corpo ou 10–20 kg',
+          suggestedLoad: '20–40 kg total (ou 10–20 kg/lado)',
           sets: 3,
           reps: '12–15',
           defaultReps: '15',
           rest: 60,
-          tags: ['Glúteos', 'Protege a coluna'],
-          cue: 'Glúteos fortes sustentam toda a coluna. Mantenha o queixo levemente recolhido olhando para frente (não jogue a cabeça para trás).'
+          tags: ['Glúteos', 'Máquina guiada'],
+          cue: 'Costas e cabeça bem apoiadas no encosto da máquina, cinto/almofada ajustado no quadril. Empurre pelos calcanhares mantendo o queixo levemente recolhido olhando para frente.'
         },
         {
           id: 'e4',
@@ -523,18 +521,16 @@ window.APP_DATA = {
         },
         {
           id: 'f6',
-          name: 'Alongamento Peitoral em Pé (Coluna ou Parede)',
-          machine: 'Coluna do Cross Over ou Parede (Em Pé)',
-          img: './img/c4.jpg',
-          suggestedLoad: 'Sem carga (soltura semanal)',
-          sets: 2,
-          reps: '30s / lado',
-          defaultReps: '30s',
-          timedSeconds: 30,
-          noWeight: true,
-          rest: 30,
-          tags: ['Mobilidade', 'Alívio cervical'],
-          cue: 'Fecha a semana em pé apoiando o antebraço na coluna do aparelho para abrir o peito e aliviar qualquer tensão nos ombros e cervical.'
+          name: 'Abdominal Máquina Sentado (Controlado)',
+          machine: 'Máquina de Abdominal Sentado (c/ Encosto)',
+          img: './img/c3.jpg',
+          suggestedLoad: '15–25 kg (2–4 placas)',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '15',
+          rest: 45,
+          tags: ['Core', 'Máquina guiada'],
+          cue: '2º estímulo de core na máquina (48h após quinta). Costas apoiadas, cabeça neutra sem puxar o pescoço e expiração firme ao contrair o abdômen.'
         }
       ],
       cardio: {
@@ -633,7 +629,7 @@ window.APP_DATA = {
     { avoid: 'Puxada ou desenvolvimento atrás da nuca', replace: 'Puxada frontal neutra/supinada e Face Pull' },
     { avoid: 'Agachamento livre com barra no pescoço', replace: 'Agachamento Goblet (haltere no peito) e Leg Press' },
     { avoid: 'Encolhimento pesado (shrugs) e Remada alta', replace: 'Face Pull, Remada apoiada e Elevação lateral leve' },
-    { avoid: 'Abdominal tradicional puxando a cabeça', replace: 'Cadeira Romana, Banco Romano, Prancha Frontal, Pallof Press e Suitcase Carry' },
+    { avoid: 'Abdominal tradicional puxando a cabeça', replace: 'Cadeira Romana, Abdominal Máquina, Banco Romano, Prancha Frontal e Pallof Press' },
     { avoid: 'Panturrilha em pé com peso nos ombros', replace: 'Panturrilha sentado ou no Leg Press' }
   ],
 
