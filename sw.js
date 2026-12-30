@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meu-treino-v10';
+const CACHE_NAME = 'meu-treino-v11';
 const ASSETS = [
   './',
   './index.html',
@@ -14,30 +14,28 @@ const ASSETS = [
   './img/a2.jpg',
   './img/a3.jpg',
   './img/a4.jpg',
-  './img/a5.jpg',
   './img/a6.jpg',
   './img/b1.jpg',
-  './img/b2.jpg',
   './img/b3.jpg',
   './img/b4.jpg',
   './img/b5.jpg',
-  './img/b6.jpg',
   './img/b7.jpg',
-  './img/c0.jpg',
-  './img/c1.jpg',
-  './img/c2.jpg',
   './img/c3.jpg',
   './img/c4.jpg',
-  './img/d1.jpg',
   './img/d2.jpg',
-  './img/d3.jpg',
   './img/d5.jpg',
-  './img/e1.jpg',
   './img/e2.jpg',
   './img/e3.jpg',
   './img/e4.jpg',
   './img/e5.jpg',
-  './img/e6.jpg'
+  './img/m_supino_reto.jpg',
+  './img/m_elev_lateral.jpg',
+  './img/m_rosca_maquina.jpg',
+  './img/m_antebraco_inversa.jpg',
+  './img/m_desenv_maquina.jpg',
+  './img/m_triceps_maquina.jpg',
+  './img/m_rosca_martelo_polia.jpg',
+  './img/m_rosca_punho_polia.jpg'
 ];
 
 self.addEventListener('install', (event) => {

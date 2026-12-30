@@ -21,7 +21,7 @@
     activeTab: 'treino',
     selectedWorkout: defaultDayWorkout(),
     autoRest: true,
-    phase: 'p1',
+    phase: 'p2',
     waterGoal: 2500,
     lastDate: todayISO(),
     warmupDone: {},
@@ -421,8 +421,8 @@
             <div class="cue-box"><strong>Coluna:</strong> ${ex.cue}</div>
             ${ex.suggestedLoad ? `
               <div class="load-hint">
-                <span><strong>Carga inicial sugerida:</strong> ${ex.suggestedLoad}</span>
-                <span class="load-hint-note">Sobrar 3–4 reps</span>
+                <span><strong>Carga sugerida:</strong> ${ex.suggestedLoad}</span>
+                <span class="load-hint-note">1–2 reps na reserva</span>
               </div>
             ` : ''}
             <div class="sets-table">
