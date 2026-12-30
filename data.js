@@ -11,7 +11,7 @@ window.APP_DATA = {
       dayShort: 'Seg',
       dayFull: 'Segunda-feira',
       title: 'Peito, Ombro, Braços & Antebraço (Força)',
-      subtitle: '1º estímulo pesado (100% máquinas/polias) · Volume dosado',
+      subtitle: '1º estímulo pesado (100% máquinas/polias) · Após descanso de Domingo',
       duration: '50–55 min',
       exercises: [
         {
@@ -99,8 +99,8 @@ window.APP_DATA = {
       id: 'B',
       dayShort: 'Ter',
       dayFull: 'Terça-feira',
-      title: 'Pernas (Quadríceps), Glúteo & Core',
-      subtitle: '100% máquinas · Zero carga na cervical + descanso p/ braços',
+      title: 'Pernas (Quadríceps), Glúteo, Core & Postura',
+      subtitle: '100% máquinas · Descanso real p/ braços e antebraço',
       duration: '50–55 min',
       exercises: [
         {
@@ -113,7 +113,7 @@ window.APP_DATA = {
           reps: '8–10',
           defaultReps: '10',
           rest: 90,
-          tags: ['Pernas', 'Pesado'],
+          tags: ['Quadríceps', 'Pesado'],
           cue: 'Zero carga sobre a cervical. Cabeça, costas e quadril 100% apoiados no encosto; não trave os joelhos no topo.'
         },
         {
@@ -130,19 +130,6 @@ window.APP_DATA = {
           cue: 'Costas e cabeça bem apoiadas. Segure 1 segundo no topo e desça o peso de forma controlada.'
         },
         {
-          id: 'e3',
-          name: 'Elevação Pélvica na Máquina (Glute Drive)',
-          machine: 'Máquina de Elevação Pélvica (Glute Drive)',
-          img: './img/e3.jpg',
-          suggestedLoad: '30–60 kg total',
-          sets: 3,
-          reps: '10–12',
-          defaultReps: '12',
-          rest: 75,
-          tags: ['Glúteos', 'Pesado'],
-          cue: 'Costas bem apoiadas no encosto, cinto ajustado no quadril. Empurre pelos calcanhares mantendo o queixo levemente recolhido.'
-        },
-        {
           id: 'b7',
           name: 'Glúteo na Polia Baixa (Coice c/ Tornozeleira)',
           machine: 'Cross Over / Polia Baixa + Tornozeleira',
@@ -156,19 +143,6 @@ window.APP_DATA = {
           cue: 'Comece pelo lado mais fraco (escoliose). Estenda a perna para trás contraindo o glúteo sem arquear a lombar.'
         },
         {
-          id: 'b4',
-          name: 'Panturrilha Sentado na Máquina',
-          machine: 'Banco Solear (Panturrilha Sentado)',
-          img: './img/b4.jpg',
-          suggestedLoad: '20–35 kg',
-          sets: 3,
-          reps: '12–15',
-          defaultReps: '15',
-          rest: 45,
-          tags: ['Panturrilha', 'Sem peso nos ombros'],
-          cue: 'Zero compressão nos ombros/cervical. Amplitude completa, pausando 1s em cima e alongando bem embaixo.'
-        },
-        {
           id: 'c3',
           name: 'Abdominal Máquina Sentado',
           machine: 'Máquina de Abdominal Sentado (c/ Encosto)',
@@ -180,6 +154,19 @@ window.APP_DATA = {
           rest: 45,
           tags: ['Core', 'Máquina'],
           cue: 'Costas apoiadas e pescoço neutro acompanhando o tronco (nunca puxe a cabeça com os braços). Solte o ar na contração.'
+        },
+        {
+          id: 'p2_f5',
+          name: 'Crucifixo Inverso na Máquina (Trapézio Médio/Postura)',
+          machine: 'Máquina Peck Deck Invertido (Apoio no Peito)',
+          img: './img/c4.jpg',
+          suggestedLoad: '15–25 kg (3–4 placas)',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '15',
+          rest: 60,
+          tags: ['Trapézio Médio/Inf.', 'Zero bíceps'],
+          cue: 'Mantém a postura e o trapézio médio ativos 2x/semana sem cansar bíceps nem antebraço. Peito colado no apoio e ombros baixos.'
         }
       ],
       cardio: {
@@ -193,7 +180,7 @@ window.APP_DATA = {
       dayShort: 'Qua',
       dayFull: 'Quarta-feira',
       title: 'Peito, Ombro, Braços & Antebraço (Moderado)',
-      subtitle: '2º estímulo (variação de ângulos e pegadas p/ poupar tendões)',
+      subtitle: '2º estímulo (48h de descanso dos braços) · Variação de ângulos',
       duration: '50–55 min',
       exercises: [
         {
@@ -281,87 +268,75 @@ window.APP_DATA = {
       id: 'D',
       dayShort: 'Qui',
       dayFull: 'Quinta-feira',
-      title: 'Costas Completo & Trapézio Médio/Inferior',
-      subtitle: '100% máquinas/polias · Trapézio seguro p/ cervical + escoliose',
+      title: 'Posterior de Coxa, Glúteos & Core',
+      subtitle: '100% máquinas · Separa Quarta e Sexta sem usar braços!',
       duration: '50–55 min',
       exercises: [
         {
-          id: 'a1',
-          name: 'Puxada Frontal na Polia (Pegada Neutra/Triângulo)',
-          machine: 'Puxador Alto (Polia c/ Triângulo)',
-          img: './img/a1.jpg',
-          suggestedLoad: '25–40 kg (5–8 placas)',
+          id: 'e4',
+          name: 'Cadeira Flexora (Pesado)',
+          machine: 'Máquina Cadeira Flexora',
+          img: './img/e4.jpg',
+          suggestedLoad: '25–45 kg (5–8 placas)',
           sets: 4,
-          reps: '8–10',
-          defaultReps: '10',
-          rest: 90,
-          tags: ['Costas', 'Pesado'],
-          cue: 'Puxe até o topo do peito trazendo os cotovelos para baixo. Nunca atrás da nuca; ombros longe das orelhas e olhar reto.'
-        },
-        {
-          id: 'a2',
-          name: 'Remada Máquina com Apoio no Peito',
-          machine: 'Remada Sentada Articulada c/ Apoio',
-          img: './img/a2.jpg',
-          suggestedLoad: '25–45 kg',
-          sets: 4,
-          reps: '8–10',
-          defaultReps: '10',
-          rest: 90,
-          tags: ['Costas + Trapézio Médio', 'Pesado'],
-          cue: 'Peito firme no apoio (zero sobrecarga na coluna). Feche bem as escápulas atrás por 1s — principal construtor de trapézio médio seguro!'
-        },
-        {
-          id: 'e2',
-          name: 'Puxada Unilateral na Polia Alta',
-          machine: 'Cross Over / Polia Alta c/ Puxador Unilateral',
-          img: './img/e2.jpg',
-          suggestedLoad: '15–25 kg (3–5 placas)',
-          sets: 3,
-          reps: '10–12 / lado',
-          defaultReps: '10',
-          rest: 60,
-          tags: ['Escoliose', 'Unilateral'],
-          cue: 'Comece sempre pelo lado mais fraco e iguale no outro. Puxe o cotovelo em direção ao quadril mantendo o tronco alinhado.'
-        },
-        {
-          id: 'a4',
-          name: 'Pullover na Polia Alta (Corda ou Barra)',
-          machine: 'Cross Over / Polia Alta c/ Barra Reta ou Corda',
-          img: './img/a4.jpg',
-          suggestedLoad: '15–25 kg (3–5 placas)',
-          sets: 3,
-          reps: '12',
+          reps: '10–12',
           defaultReps: '12',
-          rest: 60,
-          tags: ['Dorsais', 'Sem bíceps'],
-          cue: 'Isola as dorsais sem cansar o bíceps (ótimo já que você treina braços amanhã). Pescoço alinhado com o tronco.'
+          rest: 75,
+          tags: ['Posterior', 'Pesado'],
+          cue: 'Cabeça e costas apoiadas no encosto. Puxe firme para baixo e segure a volta devagar.'
         },
         {
-          id: 'c4',
-          name: 'Crucifixo Inverso na Máquina (Trapézio Médio/Inf.)',
-          machine: 'Máquina Peck Deck Invertido (Apoio no Peito)',
-          img: './img/c4.jpg',
-          suggestedLoad: '15–25 kg (3–4 placas)',
+          id: 'e3',
+          name: 'Elevação Pélvica na Máquina (Glute Drive)',
+          machine: 'Máquina de Elevação Pélvica (Glute Drive)',
+          img: './img/e3.jpg',
+          suggestedLoad: '30–60 kg total',
+          sets: 4,
+          reps: '10–12',
+          defaultReps: '12',
+          rest: 75,
+          tags: ['Glúteos', 'Pesado'],
+          cue: 'Costas bem apoiadas no encosto, cinto ajustado no quadril. Empurre pelos calcanhares mantendo o queixo levemente recolhido.'
+        },
+        {
+          id: 'e5',
+          name: 'Cadeira Abdutora',
+          machine: 'Máquina Cadeira Abdutora',
+          img: './img/e5.jpg',
+          suggestedLoad: '30–50 kg (6–9 placas)',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '15',
+          rest: 60,
+          tags: ['Glúteo médio', 'Estabilidade'],
+          cue: 'Fortalece o glúteo médio, estabilizando o quadril e a base da coluna (excelente p/ escoliose).'
+        },
+        {
+          id: 'b4',
+          name: 'Panturrilha Sentado na Máquina',
+          machine: 'Banco Solear (Panturrilha Sentado)',
+          img: './img/b4.jpg',
+          suggestedLoad: '20–35 kg',
+          sets: 3,
+          reps: '12–15',
+          defaultReps: '15',
+          rest: 45,
+          tags: ['Panturrilha', 'Sem peso nos ombros'],
+          cue: 'Zero compressão nos ombros/cervical. Amplitude completa, pausando 1s em cima e alongando bem embaixo.'
+        },
+        {
+          id: 'b5',
+          name: 'Elevação de Joelhos na Cadeira Romana',
+          machine: 'Cadeira Romana (Apoio de Antebraços)',
+          img: './img/b5.jpg',
+          suggestedLoad: 'Peso do corpo (controle lento)',
           sets: 3,
           reps: '12–15',
           defaultReps: '12',
-          rest: 60,
-          tags: ['Trapézio Médio/Inf.', 'Postura'],
-          cue: 'Peito colado no apoio. Abra os braços para trás fechando as escápulas com ombros baixos — fortalece trapézio sem comprimir a cervical.'
-        },
-        {
-          id: 'a3',
-          name: 'Face Pull na Polia com Corda',
-          machine: 'Cross Over / Polia Ajustável c/ Corda',
-          img: './img/a3.jpg',
-          suggestedLoad: '10–15 kg (2–3 placas)',
-          sets: 3,
-          reps: '15',
-          defaultReps: '15',
           rest: 45,
-          tags: ['Trapézio & Postura', 'Cervical segura'],
-          cue: 'Puxe em direção à testa abrindo os cotovelos sem encolher o pescoço. Essencial para equilibrar os 3 dias de peito/ombro!'
+          noWeight: true,
+          tags: ['Core', 'Máquina'],
+          cue: 'Costas totalmente apoiadas e ombros firmes longe das orelhas. Suba os joelhos devagar sem balançar o tronco.'
         }
       ],
       cardio: {
@@ -375,7 +350,7 @@ window.APP_DATA = {
       dayShort: 'Sex',
       dayFull: 'Sexta-feira',
       title: 'Peito, Ombro, Braços & Antebraço (Metabólico)',
-      subtitle: '3º estímulo c/ reps mais altas e tensão contínua (protege juntas)',
+      subtitle: '3º estímulo (48h após Quarta) · Reps mais altas e controle',
       duration: '50–55 min',
       exercises: [
         {
@@ -449,12 +424,12 @@ window.APP_DATA = {
           machine: 'Cross Over / Polia Baixa c/ Barra Reta',
           img: './img/m_antebraco_inversa.jpg',
           suggestedLoad: '10–15 kg (2–3 placas)',
-          sets: 3,
+          sets: 2,
           reps: '12–15',
           defaultReps: '15',
           rest: 45,
           tags: ['Antebraço', 'Polia'],
-          cue: 'Fecha o 3º estímulo de antebraço na semana. Se sentir qualquer desconforto no cotovelo, reduza para 2 séries.'
+          cue: '2 séries controladas para fechar o 3º estímulo de antebraço sem fadigar a pegada para as Costas de Sábado.'
         }
       ],
       cardio: null
@@ -463,88 +438,87 @@ window.APP_DATA = {
       id: 'F',
       dayShort: 'Sáb',
       dayFull: 'Sábado',
-      title: 'Posterior, Glúteos & Reforço Costas/Trapézio',
-      subtitle: '100% máquinas · 2º foco de pernas/glúteos + 2º foco de costas',
+      title: 'Costas Completo & Trapézio Médio/Inferior',
+      subtitle: '100% máquinas/polias · Seguido pelo Domingo de descanso total',
       duration: '50–55 min',
       exercises: [
         {
-          id: 'e4',
-          name: 'Cadeira Flexora (Pesado)',
-          machine: 'Máquina Cadeira Flexora',
-          img: './img/e4.jpg',
-          suggestedLoad: '25–45 kg (5–8 placas)',
+          id: 'a1',
+          name: 'Puxada Frontal na Polia (Pegada Neutra/Triângulo)',
+          machine: 'Puxador Alto (Polia c/ Triângulo)',
+          img: './img/a1.jpg',
+          suggestedLoad: '25–40 kg (5–8 placas)',
           sets: 4,
-          reps: '10–12',
-          defaultReps: '12',
-          rest: 75,
-          tags: ['Posterior', 'Pesado'],
-          cue: 'Cabeça e costas apoiadas no encosto. Puxe firme para baixo e segure a volta devagar.'
+          reps: '8–10',
+          defaultReps: '10',
+          rest: 90,
+          tags: ['Costas', 'Pesado'],
+          cue: 'Puxe até o topo do peito trazendo os cotovelos para baixo. Nunca atrás da nuca; ombros longe das orelhas e olhar reto.'
         },
         {
-          id: 'p2_f2',
-          name: 'Elevação Pélvica na Máquina (Glute Drive)',
-          machine: 'Máquina de Elevação Pélvica (Glute Drive)',
-          img: './img/e3.jpg',
-          suggestedLoad: '30–60 kg total',
-          sets: 3,
-          reps: '10–12',
-          defaultReps: '12',
-          rest: 75,
-          tags: ['Glúteos', 'Pesado'],
-          cue: '2º estímulo pesado de glúteo na semana (96h após terça). Queixo levemente recolhido olhando para frente.'
-        },
-        {
-          id: 'e5',
-          name: 'Cadeira Abdutora',
-          machine: 'Máquina Cadeira Abdutora',
-          img: './img/e5.jpg',
-          suggestedLoad: '30–50 kg (6–9 placas)',
-          sets: 3,
-          reps: '12–15',
-          defaultReps: '15',
-          rest: 60,
-          tags: ['Glúteo médio', 'Estabilidade'],
-          cue: 'Fortalece o glúteo médio, estabilizando o quadril e a base da coluna (excelente p/ escoliose).'
-        },
-        {
-          id: 'p2_f4',
-          name: 'Remada Máquina c/ Apoio no Peito (Reforço)',
+          id: 'a2',
+          name: 'Remada Máquina com Apoio no Peito',
           machine: 'Remada Sentada Articulada c/ Apoio',
           img: './img/a2.jpg',
-          suggestedLoad: '25–40 kg',
-          sets: 3,
-          reps: '10–12',
-          defaultReps: '12',
-          rest: 75,
-          tags: ['Reforço Costas', 'Trapézio Médio'],
-          cue: '2º estímulo de costas e trapézio médio (48h após quinta). Peito colado no apoio e escápulas fechando atrás.'
+          suggestedLoad: '25–45 kg',
+          sets: 4,
+          reps: '8–10',
+          defaultReps: '10',
+          rest: 90,
+          tags: ['Costas + Trapézio Médio', 'Pesado'],
+          cue: 'Peito firme no apoio (zero sobrecarga na coluna). Feche bem as escápulas atrás por 1s — principal construtor de trapézio médio seguro!'
         },
         {
-          id: 'p2_f5',
-          name: 'Crucifixo Inverso na Máquina (Reforço Trapézio)',
+          id: 'e2',
+          name: 'Puxada Unilateral na Polia Alta',
+          machine: 'Cross Over / Polia Alta c/ Puxador Unilateral',
+          img: './img/e2.jpg',
+          suggestedLoad: '15–25 kg (3–5 placas)',
+          sets: 3,
+          reps: '10–12 / lado',
+          defaultReps: '10',
+          rest: 60,
+          tags: ['Escoliose', 'Unilateral'],
+          cue: 'Comece sempre pelo lado mais fraco e iguale no outro. Puxe o cotovelo em direção ao quadril mantendo o tronco alinhado.'
+        },
+        {
+          id: 'a4',
+          name: 'Pullover na Polia Alta (Corda ou Barra)',
+          machine: 'Cross Over / Polia Alta c/ Barra Reta ou Corda',
+          img: './img/a4.jpg',
+          suggestedLoad: '15–25 kg (3–5 placas)',
+          sets: 3,
+          reps: '12',
+          defaultReps: '12',
+          rest: 60,
+          tags: ['Dorsais', 'Zero bíceps'],
+          cue: 'Isola as dorsais sem exigir força do bíceps. Pescoço alinhado com o tronco e olhar na diagonal para o chão.'
+        },
+        {
+          id: 'c4',
+          name: 'Crucifixo Inverso na Máquina (Trapézio Médio/Inf.)',
           machine: 'Máquina Peck Deck Invertido (Apoio no Peito)',
           img: './img/c4.jpg',
           suggestedLoad: '15–25 kg (3–4 placas)',
           sets: 3,
           reps: '12–15',
-          defaultReps: '15',
+          defaultReps: '12',
           rest: 60,
           tags: ['Trapézio Médio/Inf.', 'Postura'],
-          cue: 'Fecha a semana reforçando a parte posterior dos ombros e trapézio médio/inferior para manter sua postura aberta e cervical protegida.'
+          cue: 'Peito colado no apoio. Abra os braços para trás fechando as escápulas com ombros baixos — fortalece trapézio sem comprimir a cervical.'
         },
         {
-          id: 'b5',
-          name: 'Elevação de Joelhos na Cadeira Romana',
-          machine: 'Cadeira Romana (Apoio de Antebraços)',
-          img: './img/b5.jpg',
-          suggestedLoad: 'Peso do corpo (controle lento)',
+          id: 'a3',
+          name: 'Face Pull na Polia com Corda',
+          machine: 'Cross Over / Polia Ajustável c/ Corda',
+          img: './img/a3.jpg',
+          suggestedLoad: '10–15 kg (2–3 placas)',
           sets: 3,
-          reps: '12–15',
-          defaultReps: '12',
+          reps: '15',
+          defaultReps: '15',
           rest: 45,
-          noWeight: true,
-          tags: ['Core', 'Máquina'],
-          cue: 'Costas totalmente apoiadas e ombros firmes longe das orelhas. Suba os joelhos devagar sem balançar o tronco.'
+          tags: ['Trapézio & Postura', 'Cervical segura'],
+          cue: 'Fecha a semana abrindo os ombros e protegendo a cervical — essencial para equilibrar os 3 dias de peito/ombro!'
         }
       ],
       cardio: {
@@ -658,7 +632,7 @@ window.APP_DATA = {
       id: 'p2',
       label: 'Fase 2 (Atual)',
       name: 'Pesado · 100% Máquinas',
-      desc: 'Treinos mais pesados (1–2 reps na reserva) com 3x Peito/Ombro/Braços/Antebraço (Seg/Qua/Sex), 2x Pernas/Glúteos (Ter/Sáb) e 2x Costas/Trapézio Médio (Qui/Sáb).'
+      desc: '3x Peito/Ombro/Braços/Antebraço (Seg/Qua/Sex) intercalados com Pernas/Glúteos (Ter/Qui) + Costas/Trapézio Completo no Sábado seguido de descanso no Domingo.'
     },
     {
       id: 'p3',
