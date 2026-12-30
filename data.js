@@ -51,7 +51,7 @@ window.APP_DATA = {
           defaultReps: '12',
           rest: 60,
           tags: ['Ombro Lateral', 'Cervical segura'],
-          cue: 'Suba apenas até a linha dos ombros sem encolher o trapézio superior. Mantenha o pescoço solto e costas apoiadas.'
+          cue: 'Cotovelos dobrados a 90° apoiados nas almofadas laterais. Empurre os cotovelos para fora e para cima até a linha dos ombros (sem encolher o pescoço). Se a academia não tiver a máquina, faça unilateral na Polia Baixa.'
         },
         {
           id: 'd5',
@@ -390,7 +390,7 @@ window.APP_DATA = {
           defaultReps: '15',
           rest: 60,
           tags: ['Ombro Lateral', 'Cervical segura'],
-          cue: 'Sem impulso! Suba até a linha dos ombros mantendo o trapézio superior e o pescoço totalmente relaxados.'
+          cue: 'Cotovelos dobrados a 90° nas almofadas, empurrando para fora e para cima até a linha dos ombros (pescoço totalmente solto). Alternativa: Elevação Lateral Unilateral na Polia Baixa.'
         },
         {
           id: 'p2_e4',
