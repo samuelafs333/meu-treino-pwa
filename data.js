@@ -42,16 +42,16 @@ window.APP_DATA = {
         },
         {
           id: 'p2_a3',
-          name: 'Elevação Lateral na Máquina',
-          machine: 'Máquina de Elevação Lateral',
+          name: 'Elevação Lateral Unilateral na Polia Baixa',
+          machine: 'Cross Over / Polia Baixa c/ Puxador Unilateral',
           img: './img/m_elev_lateral.jpg',
-          suggestedLoad: '10–20 kg (controle total)',
+          suggestedLoad: '5–10 kg (1–2 placas — leve/moderado)',
           sets: 3,
-          reps: '10–12',
+          reps: '10–12 / braço',
           defaultReps: '12',
           rest: 60,
-          tags: ['Ombro Lateral', 'Cervical segura'],
-          cue: 'Cotovelos dobrados a 90° apoiados nas almofadas laterais. Empurre os cotovelos para fora e para cima até a linha dos ombros (sem encolher o pescoço). Se a academia não tiver a máquina, faça unilateral na Polia Baixa.'
+          tags: ['Ombro Lateral', 'Unilateral · Escoliose'],
+          cue: 'Fique de lado para a torre segurando o puxador com a mão mais distante (cabo passando à frente das coxas). Eleve o braço para o lado até a altura do ombro sem encolher o pescoço. Comece pelo lado mais fraco.'
         },
         {
           id: 'd5',
@@ -381,16 +381,16 @@ window.APP_DATA = {
         },
         {
           id: 'p2_e3',
-          name: 'Elevação Lateral na Máquina',
-          machine: 'Máquina de Elevação Lateral',
+          name: 'Elevação Lateral Unilateral na Polia Baixa',
+          machine: 'Cross Over / Polia Baixa c/ Puxador Unilateral',
           img: './img/m_elev_lateral.jpg',
-          suggestedLoad: '10–15 kg (leve/moderado)',
+          suggestedLoad: '5–10 kg (1–2 placas — controle total)',
           sets: 3,
-          reps: '12–15',
+          reps: '12–15 / braço',
           defaultReps: '15',
           rest: 60,
-          tags: ['Ombro Lateral', 'Cervical segura'],
-          cue: 'Cotovelos dobrados a 90° nas almofadas, empurrando para fora e para cima até a linha dos ombros (pescoço totalmente solto). Alternativa: Elevação Lateral Unilateral na Polia Baixa.'
+          tags: ['Ombro Lateral', 'Unilateral · Escoliose'],
+          cue: 'De lado para a polia baixa, puxe o cabo para o lado até a altura do ombro mantendo o trapézio e o pescoço soltos. Comece pelo lado mais fraco.'
         },
         {
           id: 'p2_e4',
