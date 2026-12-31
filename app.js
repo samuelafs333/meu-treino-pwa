@@ -216,14 +216,13 @@
     renderTimer();
   };
 
-  // Ensure sets array exists for an exercise
+  // Ensure sets array exists for an exercise (preserves custom +/- set counts)
   const getExerciseSets = (ex) => {
-    if (!state.sets[ex.id] || state.sets[ex.id].length !== ex.sets) {
-      const prev = state.sets[ex.id] || [];
-      state.sets[ex.id] = Array.from({ length: ex.sets }, (_, i) => ({
-        weight: prev[i] ? prev[i].weight : '',
-        reps: prev[i] ? prev[i].reps : ex.defaultReps,
-        done: prev[i] ? !!prev[i].done : false
+    if (!Array.isArray(state.sets[ex.id]) || state.sets[ex.id].length === 0) {
+      state.sets[ex.id] = Array.from({ length: ex.sets }, () => ({
+        weight: '',
+        reps: ex.defaultReps,
+        done: false
       }));
     }
     return state.sets[ex.id];
@@ -413,7 +412,7 @@
               ` : ''}
             </div>
             <div class="ex-meta">
-              <span class="tag">${ex.sets}x ${ex.reps}</span>
+              <span class="tag">${sArr.length}x ${ex.reps}</span>
               <button type="button" class="tag rest-btn" data-manual-rest="${ex.rest}" data-name="${ex.name}">⏱ Descanso ${ex.rest}s</button>
               ${ex.img ? `<button type="button" class="tag guide-btn" data-open-guide="${ex.id}">👁 Posição ideal</button>` : ''}
               ${tagsHtml}
@@ -429,29 +428,70 @@
               ${headHtml}
               ${rowsHtml}
             </div>
+            <div class="sets-footer">
+              <button type="button" class="set-step-btn" data-remove-set="${ex.id}" ${sArr.length <= 1 ? 'disabled' : ''}>− Remover série</button>
+              <button type="button" class="set-step-btn add" data-add-set="${ex.id}" data-default-reps="${ex.defaultReps}" ${sArr.length >= 8 ? 'disabled' : ''}>+ Adicionar série</button>
+            </div>
           </article>
         `;
       })
       .join('');
 
     // Wire inputs & buttons inside exercises
+    const syncInputValue = (inp, shouldTrim) => {
+      const exId = inp.dataset.ex;
+      const si = Number(inp.dataset.si);
+      const field = inp.dataset.field;
+      const val = shouldTrim ? inp.value.trim() : inp.value;
+      if (shouldTrim) inp.value = val;
+      state.sets[exId][si][field] = val;
+
+      // Changing Set 1 (S1) weight updates all sets below it (S2, S3, S4...);
+      // changing S2, S3, S4... only updates that individual set.
+      if (field === 'weight' && si === 0) {
+        state.sets[exId].forEach((row, idx) => {
+          if (idx > 0) {
+            row.weight = val;
+            const sibling = exList.querySelector(
+              `.set-input[data-ex="${exId}"][data-si="${idx}"][data-field="weight"]`
+            );
+            if (sibling) sibling.value = val;
+          }
+        });
+      }
+      saveState();
+    };
+
     exList.querySelectorAll('.set-input').forEach((inp) => {
-      inp.addEventListener('change', () => {
-        const exId = inp.dataset.ex;
-        const si = Number(inp.dataset.si);
-        const field = inp.dataset.field;
-        const val = inp.value.trim();
-        state.sets[exId][si][field] = val;
-        // Convenience: if user fills weight on Set 1 and Sets 2..N are empty, prefill them
-        if (field === 'weight' && si === 0 && val !== '') {
-          state.sets[exId].forEach((row, idx) => {
-            if (idx > 0 && row.weight === '') row.weight = val;
-          });
-          saveState();
-          renderTreino();
-          return;
-        }
+      inp.addEventListener('input', () => syncInputValue(inp, false));
+      inp.addEventListener('change', () => syncInputValue(inp, true));
+    });
+
+    exList.querySelectorAll('[data-add-set]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const exId = btn.dataset.addSet;
+        const arr = state.sets[exId];
+        if (!arr || arr.length >= 8) return;
+        const last = arr[arr.length - 1];
+        const first = arr[0];
+        arr.push({
+          weight: (last && last.weight !== '') ? last.weight : (first ? first.weight : ''),
+          reps: (last && last.reps) ? last.reps : (btn.dataset.defaultReps || '12'),
+          done: false
+        });
         saveState();
+        renderTreino();
+      });
+    });
+
+    exList.querySelectorAll('[data-remove-set]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const exId = btn.dataset.removeSet;
+        const arr = state.sets[exId];
+        if (!arr || arr.length <= 1) return;
+        arr.pop();
+        saveState();
+        renderTreino();
       });
     });
 

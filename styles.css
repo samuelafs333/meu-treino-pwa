@@ -1372,5 +1372,48 @@ html, body {
   gap: 8px;
 }
 
+/* Set Count Stepper (+ / - séries) */
+.sets-footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.set-step-btn {
+  height: 36px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.set-step-btn:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.set-step-btn.add {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary-ink);
+}
+
+.set-step-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+
 
 
